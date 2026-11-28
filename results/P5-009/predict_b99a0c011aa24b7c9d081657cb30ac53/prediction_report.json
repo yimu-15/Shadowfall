@@ -1,0 +1,14 @@
+{
+  "protocol": "sf-p5-009-frozen-semantic-v1",
+  "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+  "source_run": "semantic_holdout_holdout_c796f2da0583e251c462681a8d1b7b31",
+  "public_manifest_sha256": "d53e41b6f94b93f461d6cc26d1f2346f50a6c224dc8374e6b8c2f2d934d97546",
+  "rows": 3532800,
+  "samples": 4800,
+  "holdout_private_read_by_predictor": false,
+  "file_sha256": {
+    "predictions.csv.gz": "f73f5885e89f32fba5b985d3386cdae064c45f70b42b45e87630aa4b2c2ca125",
+    "public_read_hashes.jsonl": "dedf4f4e91403a8de35759978d181a5d85947e4b2ddbf9ecdf96b88bfda63ca9"
+  },
+  "note": "Per-policy logical reveal; shared lazy RGB/feature cache across configurations. No OS isolation or measured online delay."
+}

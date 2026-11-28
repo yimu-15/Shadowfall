@@ -1,0 +1,7 @@
+.godot/
+build/
+exports/
+data/
+__pycache__/
+.venv/
+*.log

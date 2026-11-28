@@ -1,0 +1,1583 @@
+{
+  "protocol": "sf-p6-006-e-performance-v1",
+  "smoke": false,
+  "completed_utc": "2026-11-26T01:32:19.408765+00:00",
+  "selected_ids": [
+    "000c88c56baa064ac7b1ec3ccd5f921f",
+    "000f8841655802a62f7aab89ffc16a16",
+    "00126a9227197f7ba2a87a01200f3f55",
+    "0014537c2a9c6f58e8eb2e1a54e53264",
+    "00214481cb29d060110ad384e5186dc8",
+    "0022c22b9480d5869b92d1c69f75c084",
+    "002d65cfbc9e3251117d72c28bd3d823",
+    "005681ceaa0813d4b294b81caf2a3dbc",
+    "00784765b64f820255b4d1d5ef7d6902",
+    "00996c89dcb001842dfc68870879db23",
+    "00a628b986b63a07dbfe735efb26bd79",
+    "00c274a7b4ac3052892e1109ea1efe1e",
+    "00ca89a76c17343d6d94d68ae0dbdac6",
+    "00e203f525f4690c76fc2127e16d87b2",
+    "00e22d3220671d970d5d3355c26bc4c9",
+    "00edec97cd72ef60c3fe036aad92db48",
+    "0108a8b3de6a978321c9ae2ad3460bd3",
+    "010a31e1af793621583fff16d33add0b",
+    "010d834a505f8ef7354f309225beff41",
+    "011224b1d8734dca905cd3fe84ea424a",
+    "01196ef3caa5b85b7e7e9342f7f6349c",
+    "012b99b582babca711eff92f71254144",
+    "012f95ac6375a82692348b6b46bffb6d",
+    "013beefa0db13c3bc40eaeac92ddf2c1",
+    "014358ba1e7c03a5ed877a0a025e97f3",
+    "01732df7613b3ed1894e187adf78d760",
+    "01777784414a18c4e90a89c9da081866",
+    "017e9a7a5c287d87346d1756716e1608",
+    "01abbf6414aa0f9482bf7f5a375e85b3",
+    "01cd3bbe54f0bf7bd080c8a81c568f60",
+    "01d0b750b366945fd83c03dac60dc6ba",
+    "01d358c478c5a7309303dbeb411de651",
+    "01dc1d1c1ebd0d343cd9670a56fe8f31",
+    "01f10051e9441db30d0d3587af2cd965",
+    "020a64740cbe5a6f8f413ef8f29addbd",
+    "0212421a0718ca1765db1900250fcc0a",
+    "021517d7589374d5509dce44025c9a1b",
+    "021bdce599ac2923c56e24ae0c76f5bb",
+    "022eac4da735d8c0291f3e56912a2741",
+    "02411c166f735c38bc4b404f9394aafd",
+    "025865f84aa226dd884b06bacb88f4b7",
+    "025a9494a5e3b6571bb8b8068cf87777",
+    "027565b902b95a0b124cb36324df5d6e",
+    "02918a0bb3926e98b6668df1ca34ed33",
+    "02a991d049af6cbfb22a8b1a2a48043f",
+    "02ad98472ec0f19bb26a7d7aaab9540a",
+    "02c33ac88b37a9383121ec75f2978ed6",
+    "02c87c06699e6534ee3d28be9ca6377f",
+    "02ccf1f202eca05223e274d56f65289c",
+    "02d14ce88db0472364e6c256ff2ecb8e",
+    "02d32978c2d6ed404771d90f143b0471",
+    "02dbaebb979fd555674bfdf2dd7dde76",
+    "02e6ec7f5e9a278cf2b6619a5a2a08bc",
+    "02eee0ac3afe2b7a0c00443424726faa",
+    "031c196c2b1cfadef7e3f03e89bc04b6",
+    "032a9ec6bde0a2f9976f32474a721a51",
+    "032dccd74b2beef54887874298405e16",
+    "035133397a4c3530b6da66226f8368d7",
+    "035a9c0c382b3934aa5e5b921516c1ce",
+    "035f6a1676573a40e773a0e1aafed4c3",
+    "036bf4ea9c6586f6ed3c8bf74fbf1449",
+    "037d519493fd168e2ebf7bdafea1257c",
+    "038d7048788f9b5954363269a7a5ab41",
+    "03956171a50f4343a623d5141445a92f"
+  ],
+  "rows": 1536,
+  "rounds": 3,
+  "levels": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "warmup": {
+    "windows": {
+      "rows": 8,
+      "wall_ns": 647689700
+    },
+    "linux": {
+      "rows": 8,
+      "wall_ns": 590833000
+    }
+  },
+  "groups": [
+    {
+      "platform": "windows",
+      "round": 0,
+      "workers": 1,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 6132945200,
+      "sessions_per_second": 10.435442990751001,
+      "engine_ms": {
+        "p50": 63.50135,
+        "p95": 92.04284499999999,
+        "p99": 107.37079899999998,
+        "max": 113.956
+      },
+      "decision_ms": {
+        "p50": 91.69035,
+        "p95": 124.45911999999998,
+        "p99": 139.60679199999998,
+        "max": 145.9141
+      },
+      "complete_ms": {
+        "p50": 93.03485,
+        "p95": 125.90330499999999,
+        "p99": 140.968178,
+        "max": 147.1355
+      },
+      "resources": {
+        "samples": 32,
+        "inside_samples": 30,
+        "cpu_time_ns": 4593750000,
+        "resource_interval_ns": 6298063800,
+        "cpu_one_core_percent": 72.93908327826085,
+        "baseline_memory_bytes": 30023680,
+        "sampled_max_memory_bytes": 36679680,
+        "inside_sampled_max_memory_bytes": 36679680,
+        "max_sample_gap_ns": 216336400,
+        "last_memory_bytes": 30437376,
+        "group_capture_start_ns": 85004203964500,
+        "group_capture_end_ns": 85010501608500
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 0,
+      "workers": 1,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4464303600,
+      "sessions_per_second": 14.33594256447971,
+      "engine_ms": {
+        "p50": 55.967783499999996,
+        "p95": 73.51143884999999,
+        "p99": 80.52491805999996,
+        "max": 90.140443
+      },
+      "decision_ms": {
+        "p50": 66.66865,
+        "p95": 84.12071499999999,
+        "p99": 91.15995699999996,
+        "max": 100.9666
+      },
+      "complete_ms": {
+        "p50": 67.98625000000001,
+        "p95": 85.65690499999998,
+        "p99": 92.54983999999996,
+        "max": 102.2342
+      },
+      "resources": {
+        "samples": 24,
+        "inside_samples": 22,
+        "cpu_time_ns": 4130899000,
+        "resource_interval_ns": 4655091885,
+        "cpu_one_core_percent": 88.73936545293348,
+        "baseline_memory_bytes": 191344640,
+        "sampled_max_memory_bytes": 192049152,
+        "inside_sampled_max_memory_bytes": 192049152,
+        "max_sample_gap_ns": 216878711,
+        "last_memory_bytes": 191664128,
+        "group_capture_start_ns": 85010506181400,
+        "group_capture_end_ns": 85015155080800
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 0,
+      "workers": 2,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4101355300,
+      "sessions_per_second": 15.604597826479457,
+      "engine_ms": {
+        "p50": 58.5140275,
+        "p95": 74.77379675,
+        "p99": 84.06218280999995,
+        "max": 97.212748
+      },
+      "decision_ms": {
+        "p50": 114.42060000000001,
+        "p95": 134.489285,
+        "p99": 155.13038999999998,
+        "max": 157.6107
+      },
+      "complete_ms": {
+        "p50": 123.99705,
+        "p95": 143.42031,
+        "p99": 160.934483,
+        "max": 163.5842
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4281691000,
+        "resource_interval_ns": 4288719830,
+        "cpu_one_core_percent": 99.8361089024554,
+        "baseline_memory_bytes": 191664128,
+        "sampled_max_memory_bytes": 193007616,
+        "inside_sampled_max_memory_bytes": 193007616,
+        "max_sample_gap_ns": 212486937,
+        "last_memory_bytes": 192430080,
+        "group_capture_start_ns": 85015157332800,
+        "group_capture_end_ns": 85019434325200
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 0,
+      "workers": 2,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 5122106000,
+      "sessions_per_second": 12.494860512453275,
+      "engine_ms": {
+        "p50": 65.7341,
+        "p95": 88.23522,
+        "p99": 261.1584489999991,
+        "max": 488.5555
+      },
+      "decision_ms": {
+        "p50": 132.5537,
+        "p95": 172.764275,
+        "p99": 540.1368449999999,
+        "max": 554.2542
+      },
+      "complete_ms": {
+        "p50": 142.34210000000002,
+        "p95": 197.40257499999998,
+        "p99": 557.455707,
+        "max": 560.304
+      },
+      "resources": {
+        "samples": 27,
+        "inside_samples": 25,
+        "cpu_time_ns": 4718750000,
+        "resource_interval_ns": 5315067100,
+        "cpu_one_core_percent": 88.78062894069578,
+        "baseline_memory_bytes": 30437376,
+        "sampled_max_memory_bytes": 136691712,
+        "inside_sampled_max_memory_bytes": 136691712,
+        "max_sample_gap_ns": 210029900,
+        "last_memory_bytes": 124751872,
+        "group_capture_start_ns": 85019436082200,
+        "group_capture_end_ns": 85024750835800
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 0,
+      "workers": 4,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4519297000,
+      "sessions_per_second": 14.161494586436785,
+      "engine_ms": {
+        "p50": 66.6438,
+        "p95": 87.942955,
+        "p99": 99.67178999999994,
+        "max": 113.4354
+      },
+      "decision_ms": {
+        "p50": 234.46115,
+        "p95": 293.19647999999995,
+        "p99": 316.1195009999999,
+        "max": 333.6696
+      },
+      "complete_ms": {
+        "p50": 275.3363,
+        "p95": 331.4594549999998,
+        "p99": 357.96874699999984,
+        "max": 394.4099
+      },
+      "resources": {
+        "samples": 24,
+        "inside_samples": 22,
+        "cpu_time_ns": 4734375000,
+        "resource_interval_ns": 4684603000,
+        "cpu_one_core_percent": 101.06245929484312,
+        "baseline_memory_bytes": 124751872,
+        "sampled_max_memory_bytes": 144039936,
+        "inside_sampled_max_memory_bytes": 144039936,
+        "max_sample_gap_ns": 212807200,
+        "last_memory_bytes": 125353984,
+        "group_capture_start_ns": 85024752271200,
+        "group_capture_end_ns": 85029436539300
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 0,
+      "workers": 4,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4161018100,
+      "sessions_per_second": 15.380851143137301,
+      "engine_ms": {
+        "p50": 60.5371515,
+        "p95": 77.5769974,
+        "p99": 89.73611143999995,
+        "max": 103.521779
+      },
+      "decision_ms": {
+        "p50": 218.7003,
+        "p95": 269.312385,
+        "p99": 288.800776,
+        "max": 295.633
+      },
+      "complete_ms": {
+        "p50": 259.95095,
+        "p95": 294.4164349999999,
+        "p99": 297.338619,
+        "max": 297.8796
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4435271000,
+        "resource_interval_ns": 4335327172,
+        "cpu_one_core_percent": 102.30533530769013,
+        "baseline_memory_bytes": 192319488,
+        "sampled_max_memory_bytes": 220389376,
+        "inside_sampled_max_memory_bytes": 220389376,
+        "max_sample_gap_ns": 213316513,
+        "last_memory_bytes": 220102656,
+        "group_capture_start_ns": 85029438333200,
+        "group_capture_end_ns": 85033770950700
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 0,
+      "workers": 8,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4173339200,
+      "sessions_per_second": 15.335441700976522,
+      "engine_ms": {
+        "p50": 59.360548,
+        "p95": 80.00237669999997,
+        "p99": 107.74854484999992,
+        "max": 127.536848
+      },
+      "decision_ms": {
+        "p50": 429.0363,
+        "p95": 531.4215800000001,
+        "p99": 555.7755789999999,
+        "max": 572.0716
+      },
+      "complete_ms": {
+        "p50": 519.6703,
+        "p95": 575.806115,
+        "p99": 608.9568839999998,
+        "max": 662.8743
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4542185000,
+        "resource_interval_ns": 4319531008,
+        "cpu_one_core_percent": 105.15458718985077,
+        "baseline_memory_bytes": 220102656,
+        "sampled_max_memory_bytes": 281853952,
+        "inside_sampled_max_memory_bytes": 275410944,
+        "max_sample_gap_ns": 215494188,
+        "last_memory_bytes": 281853952,
+        "group_capture_start_ns": 85033773280700,
+        "group_capture_end_ns": 85038129394700
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 0,
+      "workers": 8,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4729313900,
+      "sessions_per_second": 13.5326183360339,
+      "engine_ms": {
+        "p50": 68.92975,
+        "p95": 95.63128999999999,
+        "p99": 112.50583699999999,
+        "max": 117.4073
+      },
+      "decision_ms": {
+        "p50": 478.14099999999996,
+        "p95": 603.642205,
+        "p99": 623.385319,
+        "max": 628.7206
+      },
+      "complete_ms": {
+        "p50": 590.3166,
+        "p95": 660.10483,
+        "p99": 692.8954,
+        "max": 694.546
+      },
+      "resources": {
+        "samples": 26,
+        "inside_samples": 24,
+        "cpu_time_ns": 4984375000,
+        "resource_interval_ns": 4916734200,
+        "cpu_one_core_percent": 101.37572618833046,
+        "baseline_memory_bytes": 125353984,
+        "sampled_max_memory_bytes": 158138368,
+        "inside_sampled_max_memory_bytes": 158138368,
+        "max_sample_gap_ns": 212779600,
+        "last_memory_bytes": 122368000,
+        "group_capture_start_ns": 85038131590300,
+        "group_capture_end_ns": 85043047895100
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 1,
+      "workers": 2,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4133635500,
+      "sessions_per_second": 15.48273910459691,
+      "engine_ms": {
+        "p50": 59.474312499999996,
+        "p95": 73.10790535,
+        "p99": 87.83376271999997,
+        "max": 95.47154
+      },
+      "decision_ms": {
+        "p50": 120.77985000000001,
+        "p95": 146.57321999999996,
+        "p99": 157.995702,
+        "max": 158.0994
+      },
+      "complete_ms": {
+        "p50": 126.53085,
+        "p95": 152.49552,
+        "p99": 163.81037,
+        "max": 164.5292
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4318438000,
+        "resource_interval_ns": 4304187719,
+        "cpu_one_core_percent": 100.33107944937194,
+        "baseline_memory_bytes": 271675392,
+        "sampled_max_memory_bytes": 272482304,
+        "inside_sampled_max_memory_bytes": 272482304,
+        "max_sample_gap_ns": 217012724,
+        "last_memory_bytes": 271421440,
+        "group_capture_start_ns": 85043050421300,
+        "group_capture_end_ns": 85047351893000
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 1,
+      "workers": 2,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4919444200,
+      "sessions_per_second": 13.009599742995357,
+      "engine_ms": {
+        "p50": 67.8092,
+        "p95": 91.61330499999998,
+        "p99": 113.026567,
+        "max": 113.3788
+      },
+      "decision_ms": {
+        "p50": 139.179,
+        "p95": 183.64616999999996,
+        "p99": 200.61849599999996,
+        "max": 209.0484
+      },
+      "complete_ms": {
+        "p50": 147.33115,
+        "p95": 189.89981,
+        "p99": 214.6516209999999,
+        "max": 238.4362
+      },
+      "resources": {
+        "samples": 26,
+        "inside_samples": 24,
+        "cpu_time_ns": 4953125000,
+        "resource_interval_ns": 5098511800,
+        "cpu_one_core_percent": 97.14844633683107,
+        "baseline_memory_bytes": 122368000,
+        "sampled_max_memory_bytes": 136830976,
+        "inside_sampled_max_memory_bytes": 136830976,
+        "max_sample_gap_ns": 216302000,
+        "last_memory_bytes": 125657088,
+        "group_capture_start_ns": 85047353798400,
+        "group_capture_end_ns": 85052452027100
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 1,
+      "workers": 4,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4701460700,
+      "sessions_per_second": 13.612790595059106,
+      "engine_ms": {
+        "p50": 67.27250000000001,
+        "p95": 98.65749499999993,
+        "p99": 110.610767,
+        "max": 111.0764
+      },
+      "decision_ms": {
+        "p50": 246.4674,
+        "p95": 316.078945,
+        "p99": 340.204283,
+        "max": 345.6638
+      },
+      "complete_ms": {
+        "p50": 283.0463,
+        "p95": 353.24393,
+        "p99": 365.477705,
+        "max": 374.8688
+      },
+      "resources": {
+        "samples": 25,
+        "inside_samples": 23,
+        "cpu_time_ns": 4765625000,
+        "resource_interval_ns": 4870603300,
+        "cpu_one_core_percent": 97.84465509642307,
+        "baseline_memory_bytes": 125657088,
+        "sampled_max_memory_bytes": 141475840,
+        "inside_sampled_max_memory_bytes": 141475840,
+        "max_sample_gap_ns": 212829200,
+        "last_memory_bytes": 125960192,
+        "group_capture_start_ns": 85052453229300,
+        "group_capture_end_ns": 85057323512300
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 1,
+      "workers": 4,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4127458200,
+      "sessions_per_second": 15.505911119826726,
+      "engine_ms": {
+        "p50": 61.793112,
+        "p95": 76.58343374999998,
+        "p99": 89.23576915999995,
+        "max": 101.617454
+      },
+      "decision_ms": {
+        "p50": 222.7483,
+        "p95": 261.69644,
+        "p99": 271.77315899999996,
+        "max": 285.5265
+      },
+      "complete_ms": {
+        "p50": 255.5606,
+        "p95": 287.60549000000003,
+        "p99": 318.10117399999996,
+        "max": 326.2661
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4411280000,
+        "resource_interval_ns": 4332234469,
+        "cpu_one_core_percent": 101.824590325515,
+        "baseline_memory_bytes": 271351808,
+        "sampled_max_memory_bytes": 273616896,
+        "inside_sampled_max_memory_bytes": 273616896,
+        "max_sample_gap_ns": 217281144,
+        "last_memory_bytes": 273080320,
+        "group_capture_start_ns": 85057325278200,
+        "group_capture_end_ns": 85061641030400
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 1,
+      "workers": 8,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4145068400,
+      "sessions_per_second": 15.440034716918062,
+      "engine_ms": {
+        "p50": 59.9717805,
+        "p95": 80.07906549999998,
+        "p99": 98.93262245999998,
+        "max": 106.124424
+      },
+      "decision_ms": {
+        "p50": 434.214,
+        "p95": 521.449585,
+        "p99": 545.775698,
+        "max": 548.3306
+      },
+      "complete_ms": {
+        "p50": 514.8469,
+        "p95": 551.305375,
+        "p99": 557.430913,
+        "max": 565.2649
+      },
+      "resources": {
+        "samples": 23,
+        "inside_samples": 20,
+        "cpu_time_ns": 4439767000,
+        "resource_interval_ns": 4326726950,
+        "cpu_one_core_percent": 102.61259957714688,
+        "baseline_memory_bytes": 273080320,
+        "sampled_max_memory_bytes": 288387072,
+        "inside_sampled_max_memory_bytes": 287961088,
+        "max_sample_gap_ns": 215903257,
+        "last_memory_bytes": 288129024,
+        "group_capture_start_ns": 85061643502000,
+        "group_capture_end_ns": 85065974485700
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 1,
+      "workers": 8,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4604751400,
+      "sessions_per_second": 13.898687342817247,
+      "engine_ms": {
+        "p50": 66.88685000000001,
+        "p95": 89.32906,
+        "p99": 98.23268899999995,
+        "max": 109.2827
+      },
+      "decision_ms": {
+        "p50": 461.9765,
+        "p95": 579.807475,
+        "p99": 634.1136859999999,
+        "max": 652.7477
+      },
+      "complete_ms": {
+        "p50": 573.28525,
+        "p95": 657.807645,
+        "p99": 658.6234979999999,
+        "max": 658.9671
+      },
+      "resources": {
+        "samples": 25,
+        "inside_samples": 23,
+        "cpu_time_ns": 4671875000,
+        "resource_interval_ns": 4786659300,
+        "cpu_one_core_percent": 97.60199561309909,
+        "baseline_memory_bytes": 125960192,
+        "sampled_max_memory_bytes": 165543936,
+        "inside_sampled_max_memory_bytes": 165543936,
+        "max_sample_gap_ns": 214109400,
+        "last_memory_bytes": 126611456,
+        "group_capture_start_ns": 85065976642900,
+        "group_capture_end_ns": 85070762985600
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 1,
+      "workers": 1,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 6150487800,
+      "sessions_per_second": 10.405678717060459,
+      "engine_ms": {
+        "p50": 65.0372,
+        "p95": 104.4634899999999,
+        "p99": 113.52543799999998,
+        "max": 119.1875
+      },
+      "decision_ms": {
+        "p50": 90.9865,
+        "p95": 125.01953999999998,
+        "p99": 147.76840399999998,
+        "max": 152.8205
+      },
+      "complete_ms": {
+        "p50": 92.2976,
+        "p95": 126.43487999999998,
+        "p99": 149.064609,
+        "max": 154.3287
+      },
+      "resources": {
+        "samples": 32,
+        "inside_samples": 30,
+        "cpu_time_ns": 4796875000,
+        "resource_interval_ns": 6317715800,
+        "cpu_one_core_percent": 75.92736286111509,
+        "baseline_memory_bytes": 126611456,
+        "sampled_max_memory_bytes": 132055040,
+        "inside_sampled_max_memory_bytes": 132055040,
+        "max_sample_gap_ns": 214838600,
+        "last_memory_bytes": 125497344,
+        "group_capture_start_ns": 85070764264900,
+        "group_capture_end_ns": 85077081665900
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 1,
+      "workers": 1,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4648464700,
+      "sessions_per_second": 13.767986664500217,
+      "engine_ms": {
+        "p50": 57.9612805,
+        "p95": 74.84392749999998,
+        "p99": 83.77790157999995,
+        "max": 95.921929
+      },
+      "decision_ms": {
+        "p50": 68.9274,
+        "p95": 86.20533999999999,
+        "p99": 96.27132799999995,
+        "max": 107.2046
+      },
+      "complete_ms": {
+        "p50": 70.52170000000001,
+        "p95": 87.85136999999999,
+        "p99": 97.77706199999996,
+        "max": 108.7029
+      },
+      "resources": {
+        "samples": 25,
+        "inside_samples": 23,
+        "cpu_time_ns": 4301586000,
+        "resource_interval_ns": 4841805936,
+        "cpu_one_core_percent": 88.8425942067745,
+        "baseline_memory_bytes": 286896128,
+        "sampled_max_memory_bytes": 286896128,
+        "inside_sampled_max_memory_bytes": 286408704,
+        "max_sample_gap_ns": 211600113,
+        "last_memory_bytes": 286216192,
+        "group_capture_start_ns": 85077083434900,
+        "group_capture_end_ns": 85081920104700
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 2,
+      "workers": 4,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4578298600,
+      "sessions_per_second": 13.978992108553165,
+      "engine_ms": {
+        "p50": 65.11245,
+        "p95": 89.132925,
+        "p99": 106.96537799999999,
+        "max": 110.4363
+      },
+      "decision_ms": {
+        "p50": 248.75605000000002,
+        "p95": 309.70610999999997,
+        "p99": 325.007302,
+        "max": 327.5617
+      },
+      "complete_ms": {
+        "p50": 281.9308,
+        "p95": 338.39142,
+        "p99": 378.4961299999999,
+        "max": 413.8007
+      },
+      "resources": {
+        "samples": 24,
+        "inside_samples": 22,
+        "cpu_time_ns": 4593750000,
+        "resource_interval_ns": 4745766700,
+        "cpu_one_core_percent": 96.79679365612304,
+        "baseline_memory_bytes": 125497344,
+        "sampled_max_memory_bytes": 144650240,
+        "inside_sampled_max_memory_bytes": 144650240,
+        "max_sample_gap_ns": 214740600,
+        "last_memory_bytes": 125968384,
+        "group_capture_start_ns": 85081921900500,
+        "group_capture_end_ns": 85086667365600
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 2,
+      "workers": 4,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4069543400,
+      "sessions_per_second": 15.72658003843871,
+      "engine_ms": {
+        "p50": 59.777148,
+        "p95": 76.72039564999999,
+        "p99": 89.21066771999995,
+        "max": 101.995293
+      },
+      "decision_ms": {
+        "p50": 215.8478,
+        "p95": 264.01367,
+        "p99": 273.43037599999997,
+        "max": 286.1027
+      },
+      "complete_ms": {
+        "p50": 250.37445,
+        "p95": 285.58612999999997,
+        "p99": 287.92546699999997,
+        "max": 288.0383
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4353287000,
+        "resource_interval_ns": 4262297072,
+        "cpu_one_core_percent": 102.13476269868033,
+        "baseline_memory_bytes": 285941760,
+        "sampled_max_memory_bytes": 287268864,
+        "inside_sampled_max_memory_bytes": 287268864,
+        "max_sample_gap_ns": 215363357,
+        "last_memory_bytes": 286715904,
+        "group_capture_start_ns": 85086669361000,
+        "group_capture_end_ns": 85090916431100
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 2,
+      "workers": 8,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4107868100,
+      "sessions_per_second": 15.579857590851079,
+      "engine_ms": {
+        "p50": 60.093516,
+        "p95": 77.5783553,
+        "p99": 104.39905138999994,
+        "max": 119.885993
+      },
+      "decision_ms": {
+        "p50": 424.63035,
+        "p95": 511.408035,
+        "p99": 546.923328,
+        "max": 557.6991
+      },
+      "complete_ms": {
+        "p50": 511.5096,
+        "p95": 556.67705,
+        "p99": 569.5201129999999,
+        "max": 585.0464
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4410274000,
+        "resource_interval_ns": 4292288800,
+        "cpu_one_core_percent": 102.74877123831928,
+        "baseline_memory_bytes": 286191616,
+        "sampled_max_memory_bytes": 289935360,
+        "inside_sampled_max_memory_bytes": 289935360,
+        "max_sample_gap_ns": 213394505,
+        "last_memory_bytes": 288673792,
+        "group_capture_start_ns": 85090918707000,
+        "group_capture_end_ns": 85095193520500
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 2,
+      "workers": 8,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4717353700,
+      "sessions_per_second": 13.566928424298563,
+      "engine_ms": {
+        "p50": 69.22475,
+        "p95": 95.62306999999998,
+        "p99": 107.28134099999995,
+        "max": 118.3878
+      },
+      "decision_ms": {
+        "p50": 471.67355,
+        "p95": 601.928475,
+        "p99": 632.8243479999999,
+        "max": 655.0006
+      },
+      "complete_ms": {
+        "p50": 595.54785,
+        "p95": 658.717895,
+        "p99": 682.4011959999998,
+        "max": 721.7767
+      },
+      "resources": {
+        "samples": 25,
+        "inside_samples": 23,
+        "cpu_time_ns": 4890625000,
+        "resource_interval_ns": 4884461800,
+        "cpu_one_core_percent": 100.12617971543968,
+        "baseline_memory_bytes": 125968384,
+        "sampled_max_memory_bytes": 164290560,
+        "inside_sampled_max_memory_bytes": 164290560,
+        "max_sample_gap_ns": 214266600,
+        "last_memory_bytes": 122503168,
+        "group_capture_start_ns": 85095195801300,
+        "group_capture_end_ns": 85100079884200
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 2,
+      "workers": 1,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 6066670900,
+      "sessions_per_second": 10.549443188025908,
+      "engine_ms": {
+        "p50": 62.70825,
+        "p95": 91.38135,
+        "p99": 112.46558299999998,
+        "max": 117.251
+      },
+      "decision_ms": {
+        "p50": 91.28829999999999,
+        "p95": 116.23519499999998,
+        "p99": 143.11150799999996,
+        "max": 148.1694
+      },
+      "complete_ms": {
+        "p50": 92.32275,
+        "p95": 117.36652499999997,
+        "p99": 144.57899799999998,
+        "max": 149.7988
+      },
+      "resources": {
+        "samples": 32,
+        "inside_samples": 30,
+        "cpu_time_ns": 4593750000,
+        "resource_interval_ns": 6268846800,
+        "cpu_one_core_percent": 73.27902797050328,
+        "baseline_memory_bytes": 122503168,
+        "sampled_max_memory_bytes": 132485120,
+        "inside_sampled_max_memory_bytes": 132485120,
+        "max_sample_gap_ns": 213239500,
+        "last_memory_bytes": 126251008,
+        "group_capture_start_ns": 85100081148900,
+        "group_capture_end_ns": 85106349711100
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 2,
+      "workers": 1,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4502126700,
+      "sessions_per_second": 14.215503975043617,
+      "engine_ms": {
+        "p50": 55.9691545,
+        "p95": 73.26323289999999,
+        "p99": 82.34605446999997,
+        "max": 90.57022
+      },
+      "decision_ms": {
+        "p50": 66.80335,
+        "p95": 85.26877999999998,
+        "p99": 93.43582599999998,
+        "max": 100.9768
+      },
+      "complete_ms": {
+        "p50": 68.23155,
+        "p95": 86.62328999999998,
+        "p99": 94.86679199999998,
+        "max": 102.3459
+      },
+      "resources": {
+        "samples": 24,
+        "inside_samples": 22,
+        "cpu_time_ns": 4155360000,
+        "resource_interval_ns": 4701721472,
+        "cpu_one_core_percent": 88.37954406160111,
+        "baseline_memory_bytes": 288493568,
+        "sampled_max_memory_bytes": 288493568,
+        "inside_sampled_max_memory_bytes": 288256000,
+        "max_sample_gap_ns": 217042226,
+        "last_memory_bytes": 288051200,
+        "group_capture_start_ns": 85106351595000,
+        "group_capture_end_ns": 85111033706900
+      }
+    },
+    {
+      "platform": "linux",
+      "round": 2,
+      "workers": 2,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4060704300,
+      "sessions_per_second": 15.76081272403903,
+      "engine_ms": {
+        "p50": 58.2640195,
+        "p95": 74.3559421,
+        "p99": 83.46428549999995,
+        "max": 94.981158
+      },
+      "decision_ms": {
+        "p50": 115.2416,
+        "p95": 138.36513,
+        "p99": 146.88136399999996,
+        "max": 156.8525
+      },
+      "complete_ms": {
+        "p50": 123.18745000000001,
+        "p95": 142.74067,
+        "p99": 159.069711,
+        "max": 159.114
+      },
+      "resources": {
+        "samples": 22,
+        "inside_samples": 20,
+        "cpu_time_ns": 4294204000,
+        "resource_interval_ns": 4205905708,
+        "cpu_one_core_percent": 102.09938829184993,
+        "baseline_memory_bytes": 288051200,
+        "sampled_max_memory_bytes": 289394688,
+        "inside_sampled_max_memory_bytes": 289394688,
+        "max_sample_gap_ns": 213134305,
+        "last_memory_bytes": 288292864,
+        "group_capture_start_ns": 85111035969800,
+        "group_capture_end_ns": 85115269142200
+      }
+    },
+    {
+      "platform": "windows",
+      "round": 2,
+      "workers": 2,
+      "sessions": 64,
+      "frames": 256,
+      "requests": 320,
+      "actions": {
+        "2": 55,
+        "1": 4,
+        "0": 5
+      },
+      "wall_ns": 4767910600,
+      "sessions_per_second": 13.423070474517706,
+      "engine_ms": {
+        "p50": 65.18115,
+        "p95": 103.15333499999997,
+        "p99": 114.273243,
+        "max": 116.2854
+      },
+      "decision_ms": {
+        "p50": 127.33385,
+        "p95": 189.90704499999998,
+        "p99": 221.78527999999994,
+        "max": 234.4508
+      },
+      "complete_ms": {
+        "p50": 137.3585,
+        "p95": 199.75177,
+        "p99": 238.61846299999985,
+        "max": 275.7254
+      },
+      "resources": {
+        "samples": 26,
+        "inside_samples": 24,
+        "cpu_time_ns": 4890625000,
+        "resource_interval_ns": 4934457500,
+        "cpu_one_core_percent": 99.11170579541925,
+        "baseline_memory_bytes": 126251008,
+        "sampled_max_memory_bytes": 139608064,
+        "inside_sampled_max_memory_bytes": 139608064,
+        "max_sample_gap_ns": 215670500,
+        "last_memory_bytes": 125562880,
+        "group_capture_start_ns": 85115271161600,
+        "group_capture_end_ns": 85120205321500
+      }
+    }
+  ],
+  "pooled": [
+    {
+      "platform": "windows",
+      "workers": 1,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 18350103900,
+      "sessions_per_second": 10.46315601515477,
+      "engine_ms": {
+        "p50": 63.751900000000006,
+        "p95": 95.26302999999993,
+        "p99": 114.25255000000001,
+        "max": 119.1875
+      },
+      "decision_ms": {
+        "p50": 91.20165,
+        "p95": 125.180185,
+        "p99": 146.117077,
+        "max": 152.8205
+      },
+      "complete_ms": {
+        "p50": 92.4666,
+        "p95": 126.60649,
+        "p99": 147.37519700000001,
+        "max": 154.3287
+      }
+    },
+    {
+      "platform": "windows",
+      "workers": 2,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 14809460800,
+      "sessions_per_second": 12.964685385439557,
+      "engine_ms": {
+        "p50": 66.40665,
+        "p95": 98.230835,
+        "p99": 117.30441600000003,
+        "max": 488.5555
+      },
+      "decision_ms": {
+        "p50": 133.4534,
+        "p95": 185.88123,
+        "p99": 261.216341000001,
+        "max": 554.2542
+      },
+      "complete_ms": {
+        "p50": 141.90345000000002,
+        "p95": 198.73886499999998,
+        "p99": 300.93057500000094,
+        "max": 560.304
+      }
+    },
+    {
+      "platform": "windows",
+      "workers": 4,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 13799056300,
+      "sessions_per_second": 13.91399497369976,
+      "engine_ms": {
+        "p50": 66.53035,
+        "p95": 89.22219,
+        "p99": 110.493909,
+        "max": 113.4354
+      },
+      "decision_ms": {
+        "p50": 240.94740000000002,
+        "p95": 311.69237499999997,
+        "p99": 333.969147,
+        "max": 345.6638
+      },
+      "complete_ms": {
+        "p50": 282.48235,
+        "p95": 342.64721999999995,
+        "p99": 376.6274990000001,
+        "max": 413.8007
+      }
+    },
+    {
+      "platform": "windows",
+      "workers": 8,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 14051419000,
+      "sessions_per_second": 13.6641004015324,
+      "engine_ms": {
+        "p50": 68.15135000000001,
+        "p95": 94.18233,
+        "p99": 110.32740900000003,
+        "max": 118.3878
+      },
+      "decision_ms": {
+        "p50": 469.3397,
+        "p95": 602.3643,
+        "p99": 630.883039,
+        "max": 655.0006
+      },
+      "complete_ms": {
+        "p50": 584.54375,
+        "p95": 658.53024,
+        "p99": 692.1618000000001,
+        "max": 721.7767
+      }
+    },
+    {
+      "platform": "linux",
+      "workers": 1,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 13614895000,
+      "sessions_per_second": 14.102202036813358,
+      "engine_ms": {
+        "p50": 56.6138995,
+        "p95": 73.95810494999999,
+        "p99": 90.17912293,
+        "max": 95.921929
+      },
+      "decision_ms": {
+        "p50": 67.44065,
+        "p95": 85.399565,
+        "p99": 100.967518,
+        "max": 107.2046
+      },
+      "complete_ms": {
+        "p50": 68.83385,
+        "p95": 86.782395,
+        "p99": 102.244253,
+        "max": 108.7029
+      }
+    },
+    {
+      "platform": "linux",
+      "workers": 2,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 12295695100,
+      "sessions_per_second": 15.615221298062279,
+      "engine_ms": {
+        "p50": 58.5828675,
+        "p95": 74.73867875,
+        "p99": 95.02529238,
+        "max": 97.212748
+      },
+      "decision_ms": {
+        "p50": 116.79015,
+        "p95": 138.62739,
+        "p99": 157.639869,
+        "max": 158.0994
+      },
+      "complete_ms": {
+        "p50": 124.50274999999999,
+        "p95": 143.87749499999998,
+        "p99": 163.40584,
+        "max": 164.5292
+      }
+    },
+    {
+      "platform": "linux",
+      "workers": 4,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 12358019700,
+      "sessions_per_second": 15.536469811583162,
+      "engine_ms": {
+        "p50": 60.5371515,
+        "p95": 77.5626438,
+        "p99": 101.65145951,
+        "max": 103.521779
+      },
+      "decision_ms": {
+        "p50": 218.88275,
+        "p95": 264.37377499999997,
+        "p99": 285.578358,
+        "max": 295.633
+      },
+      "complete_ms": {
+        "p50": 255.38765,
+        "p95": 287.53133,
+        "p99": 299.26796700000006,
+        "max": 326.2661
+      }
+    },
+    {
+      "platform": "linux",
+      "workers": 8,
+      "sessions": 192,
+      "frames": 768,
+      "requests": 960,
+      "actions": {
+        "2": 165,
+        "1": 12,
+        "0": 15
+      },
+      "wall_ns": 12426275700,
+      "sessions_per_second": 15.451129898880321,
+      "engine_ms": {
+        "p50": 59.851631499999996,
+        "p95": 79.57102639999998,
+        "p99": 107.36296521000006,
+        "max": 127.536848
+      },
+      "decision_ms": {
+        "p50": 426.83445,
+        "p95": 525.9583899999999,
+        "p99": 549.173765,
+        "max": 572.0716
+      },
+      "complete_ms": {
+        "p50": 514.0388499999999,
+        "p95": 562.59003,
+        "p99": 577.9890770000001,
+        "max": 662.8743
+      }
+    }
+  ],
+  "pre_health": {
+    "windows": {
+      "status": "ok",
+      "protocol": "sf-p6-002-api-v1",
+      "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+      "sessions": 0,
+      "capacity": 64,
+      "ttl_seconds": 300,
+      "runtime": {
+        "fastapi": "0.128.2",
+        "pydantic": "2.13.5",
+        "uvicorn": "0.48.0"
+      },
+      "source_sha256": {
+        "semantic_api.py": "325c6c4154722f0f9c04e3ca2dea6c56f9d42ebe35821927a0bd9b06ebd483ed",
+        "live_semantic.py": "046f7d78008520b5fd11a343d4aae2bfaf277d66e6046d470c12babe8bcbbad7"
+      }
+    },
+    "linux": {
+      "status": "ok",
+      "protocol": "sf-p6-002-api-v1",
+      "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+      "sessions": 0,
+      "capacity": 64,
+      "ttl_seconds": 300,
+      "runtime": {
+        "fastapi": "0.128.2",
+        "pydantic": "2.13.5",
+        "uvicorn": "0.48.0"
+      },
+      "source_sha256": {
+        "semantic_api.py": "325c6c4154722f0f9c04e3ca2dea6c56f9d42ebe35821927a0bd9b06ebd483ed",
+        "live_semantic.py": "046f7d78008520b5fd11a343d4aae2bfaf277d66e6046d470c12babe8bcbbad7"
+      }
+    }
+  },
+  "post_health": {
+    "windows": {
+      "status": "ok",
+      "protocol": "sf-p6-002-api-v1",
+      "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+      "sessions": 0,
+      "capacity": 64,
+      "ttl_seconds": 300,
+      "runtime": {
+        "fastapi": "0.128.2",
+        "pydantic": "2.13.5",
+        "uvicorn": "0.48.0"
+      },
+      "source_sha256": {
+        "semantic_api.py": "325c6c4154722f0f9c04e3ca2dea6c56f9d42ebe35821927a0bd9b06ebd483ed",
+        "live_semantic.py": "046f7d78008520b5fd11a343d4aae2bfaf277d66e6046d470c12babe8bcbbad7"
+      }
+    },
+    "linux": {
+      "status": "ok",
+      "protocol": "sf-p6-002-api-v1",
+      "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+      "sessions": 0,
+      "capacity": 64,
+      "ttl_seconds": 300,
+      "runtime": {
+        "fastapi": "0.128.2",
+        "pydantic": "2.13.5",
+        "uvicorn": "0.48.0"
+      },
+      "source_sha256": {
+        "semantic_api.py": "325c6c4154722f0f9c04e3ca2dea6c56f9d42ebe35821927a0bd9b06ebd483ed",
+        "live_semantic.py": "046f7d78008520b5fd11a343d4aae2bfaf277d66e6046d470c12babe8bcbbad7"
+      }
+    }
+  },
+  "container_after": {
+    "id": "7b1751808fa19719ea424e4070c4edb63edd9cf456b815bb4d037e24ccd7b1ff",
+    "image_ref": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+    "image_tag_id": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+    "running": true,
+    "status": "running",
+    "exit_code": 0,
+    "oom_killed": false,
+    "started_at": "2026-11-26T01:25:47.353994378Z",
+    "finished_at": "2026-11-26T01:25:43.488434676Z",
+    "restart_count": 0,
+    "restart_policy": "no",
+    "pid": 4550,
+    "memory_limit": 0,
+    "nano_cpus": 0,
+    "cpu_quota": 0,
+    "cpuset": "",
+    "readonly_rootfs": true
+  },
+  "reference_http_sha256": "3c5eb674cf204231f684b7fe52872570e75f4e9477ca4d888157a2e989fe6248",
+  "parity_report_sha256": "7555f8b41e94127c73264657deafef4d15a53cd013a284ba2b19c974b09a6b50",
+  "recovery_report_sha256": "ac401c048925ad3cee49a76f58b3007d8318a1b66227fc9f1778a73cf1e8885c",
+  "stress_source_sha256": "3df08213a67e01ecf859ed67cc3d062b4ae22137e0908332e40d3a7de5d99a6c",
+  "client_source_sha256": "257c1500115dd2501ad7f8e034ba03aff23b38897cc57eea9be7c42ccf86508d",
+  "sampler_source_sha256": "8c61034b8c1cad17b155929e0a7639bc08e24ae9bf2df501ea816e1eddfc5127",
+  "file_sha256": {
+    "sessions.csv": "1ff6e02ad9d289d6ccc06ec57aab2ed724d2257ff40ff72e0a3d7a9b6b446f5f",
+    "resources.jsonl": "711e1311ab6412e7cb4948eb3f34271b983d0d6ba10ad1be342c7b4d5690436c",
+    "groups.jsonl": "cfa2655ebd404c2ff05a62df52a9d8649dc36786f23c0657ec51280d67217ea9",
+    "preflight.json": "6e60ce1743d189e70a1fd788c56bf7b77af456820cf2548d1dff343122d239a5",
+    "linux-sampler.stderr.log": "07090860873f95f234ab14837bb137ec3379388128c614cbedd4e7f28cfeab76"
+  },
+  "resource_interval_target_s": 0.2,
+  "note": "Closed-loop fixed public RGB; preloaded PNGs; separate sequential platform groups; alternating order; no inference retries. Timing includes HTTP and lock waits; complete includes DELETE. Resource bracket includes health checks, sampler and boundary overhead; CPU is one-core equivalents. Windows process working set and Linux container cgroup memory.current are distinct accounting scopes; sampled maximum is not exact peak. No real gameplay, production capacity or causal OS speed claim."
+}

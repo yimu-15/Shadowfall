@@ -1,0 +1,7 @@
+# SF-P5-008C v0.6.8 — Action-conditioned development
+Use only the accepted v0.6.7 480-sample development run. No historical independent test reads or recapture. Revalidate capture and accepted manifest/report hashes.
+Run `python tools/research/test_action_conditioned.py` then `python tools/research/evaluate_action_conditioned.py`.
+LOCO: six folds, 400 train/80 test. LOAO: four folds, 360 train/120 test, shared contexts (not simultaneous context/action holdout). Action semantics specified from source, not zero-shot semantic learning.
+Six representations: gold, generic (exact non-footer RGB change), generic_receipt, receipt_only, conditioned, conditioned_receipt. Shared DP trained only on training folds, no action identity as policy token. Receipt templates only from training folds with unique class and >=2 groups. Unknown/other and unchanged distinct. Gold from prior frozen OCR; HP bar fraction with 0.025 tolerance; equip ROI change proxies, not attack/defense OCR or exact item identification.
+All feature extraction performed offline by evaluator; logical query reveal only, not actual query timing. Common pre-bag cost added in inclusive metric. Five regime labels only used for training weights and evaluation. Original cost configs, fixed query order. Keep all negative results. No LP or independent validation in this version.
+Expected 184320 decisions, 384 aggregate rows, 10 fold bundles (96 tables each), 2304 context rows, 1536 action rows, 1920 regime rows, 768 mixture rows, 60 decoder rows. Save report and all CSV/JSONL; no overwrites.

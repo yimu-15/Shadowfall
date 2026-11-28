@@ -1,0 +1,134 @@
+{
+  "base_commit": "9f4f0f61de8e8a4e07b291d352c514e7cd801199",
+  "build_evidence": {
+    "EVIDENCE_SHA256SUMS": "120a5a321e89ba36f1ec237dca0016412952115337566056386389003c6eca45",
+    "base-image.json": "0aaec9f5cc3e3d3d6a95ac570f1426041729467f8c6933dcf9a60adc1a02c754",
+    "build.log": "a3b4389c41c67d4d5825a9766b91c74f8dbd3986915764daa592bc5c394047e0",
+    "dpkg-versions.txt": "66735c58bba505134bb87234181269567edc545fc5997629602380fc598d42d6",
+    "engine-check.txt": "9a8a347210c16429155bd421753c5761a73cadf7897bff08a7b703b98a9c6b2b",
+    "pip-freeze.txt": "dd4d8a2827b3ae440289a3b11ba57ff4501b6a2d07167f65978a638336cd7d80",
+    "runtime-image.json": "2a44c2e7adace316c605663f7d05a0b31ecb3d2181e45447bc8005c7ba330918"
+  },
+  "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+  "frozen_commit": "c7ced5886ea37d7393a5993a6f494b30faecc9aa",
+  "historical_runs": {
+    "data/research/deployment_runs/parity_fbdeabd89bed4ac4829407480ab50a12": {
+      "report.json": "7555f8b41e94127c73264657deafef4d15a53cd013a284ba2b19c974b09a6b50",
+      "sessions.csv": "a107bd81a48c5509903077e22af6b89d627beaaa2cd1a58cde17f929ccec0ec9"
+    },
+    "data/research/deployment_runs/perf_8d8680c836df4e429d347996a9775e79": {
+      "groups.jsonl": "cfa2655ebd404c2ff05a62df52a9d8649dc36786f23c0657ec51280d67217ea9",
+      "linux-sampler.stderr.log": "07090860873f95f234ab14837bb137ec3379388128c614cbedd4e7f28cfeab76",
+      "preflight.json": "6e60ce1743d189e70a1fd788c56bf7b77af456820cf2548d1dff343122d239a5",
+      "report.json": "5b24bc1ab028073f21baab85f8cb6588492f093a07390f8671bc6f0747ef8e2c",
+      "resources.jsonl": "711e1311ab6412e7cb4948eb3f34271b983d0d6ba10ad1be342c7b4d5690436c",
+      "sessions.csv": "1ff6e02ad9d289d6ccc06ec57aab2ed724d2257ff40ff72e0a3d7a9b6b446f5f"
+    },
+    "data/research/deployment_runs/recovery_04716c8e95c344daae4532d51305117f": {
+      "events.jsonl": "d1e661a873f12434f2c4ffa67dde49ffce6aad508c4109e165c52b908f2e5f23",
+      "report.json": "ac401c048925ad3cee49a76f58b3007d8318a1b66227fc9f1778a73cf1e8885c"
+    },
+    "data/research/deployment_runs/smoke_33d45c54fec54ae3a2006fc24e1e7296": {
+      "report.json": "65039eda938ae83a7396adc1b648e66e5aa0732e3b8f285d4a716bde59592727",
+      "sessions.csv": "956b9e180b97660f2a8fac7f5b743f6fa7814ab1fea6692132fab5491ab1106e"
+    },
+    "data/research/semantic_load_runs/load_93603941e05e408aa0106b9b09a268f1": {
+      "probes.json": "d7f090e1947914aaab347acbd215b69c0df68edb8b9a77d92171252d6988cae0",
+      "report.json": "c82bb54dfbc6af09cd92763654c7834461f1d8b4997e00530b9bc75291f3b0b7",
+      "sessions.csv": "1866e7b05a00bc3537db453e132a355736f961579cece3ed863149925f867dbe"
+    }
+  },
+  "limitations": [
+    "manual full offline playthrough not recorded",
+    "P5 scientific effect sizes not re-audited here",
+    "ONNX microbenchmark inherited, not re-audited here",
+    "raw live PNG bytes not independently re-read"
+  ],
+  "live_runs": {
+    "linux": [
+      "godot_linux_live_runs/run_154438e86e1cccf196d0713eaba829ad",
+      "08e07ac4eb5c2c501815da3ae74ccb0484ad32fcd9f02208fa2c85398dde5f2c",
+      "2efd148f3e2a3a249e80d92e73a8d916a753c71ab7004fa3f23c53a2f2d516c1"
+    ],
+    "windows": [
+      "godot_live_runs/run_adf0fde2ad55f9c77de4d91c66ec5578",
+      "3742335dac4d75da3e88c088914dc9a11b531e7737564d59aa23f79b8dd616c4",
+      "40286211e928b776c1c82053dbb14f114a08a344fe83bd232a38b72819755f5f"
+    ]
+  },
+  "player_files": {
+    "PLAYER_GUIDE.md": [
+      1888,
+      "cf2cead20749cc91ae93a7f8c8aebf87e46e0c674849810f7839b380bda22f26"
+    ],
+    "Shadowfall.exe": [
+      109268480,
+      "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    ],
+    "Shadowfall.pck": [
+      263244,
+      "f6c5a2ea4c0e8848d0f13319a0639040531410f399e8ffafe674099f5018d65f"
+    ]
+  },
+  "protocol": "sf-p6-007-c-final-v1",
+  "snapshot_sha256": "e81a9415d291f97079f119873f5e4be0b1b1427eb6986f406bbc61dae5c6af7f",
+  "sources": {
+    "docs/CAREER_PORTFOLIO_V090.md": "01880842f2fc636725a520d5b76098c24eb281c1aec62f8be923c8c081e6c46e",
+    "docs/PAPER_HANDOFF_V090.md": "bbfbbadbeabac039612c50a6396759f2df7eb422e605ca4734e237aee917f411",
+    "docs/RELEASE_EVIDENCE_V090.md": "a14411570dd4c981d2749fd3497d600695f6b01945bdaf21575431280b0ab914",
+    "docs/RELEASE_V090.md": "218486fa24e0eab317c0ce46ae3c22c2fb1a3f85f4a9ffc1d7511d21535adcd4",
+    "docs/SF-P6-006_B2_ACCEPTANCE.md": "b9e20e7f2c063c601b1ed41921d5e62424973155302915d3c65610b2572288bf",
+    "docs/SF-P6-006_C_ACCEPTANCE.md": "837052c20d6a71f0b0dd40f32af1424af2ecaf5b3459fc0df022d42b1c707279",
+    "docs/SF-P6-006_D_ACCEPTANCE.md": "7e1db923c2c8191ab6cbe17a93a95075d7cafb1dd96aafdd647c48a67fd621a8",
+    "docs/SF-P6-006_E_ACCEPTANCE.md": "63652feaaa177746c0984b932f09fd9f0e500a2232e1b4126992d1899b95937f",
+    "docs/SF-P6-007_A_ACCEPTANCE.md": "2b4723440520319e992ffd2b9e7f24fc052d5f604e8427235dc6a2ee004b9305",
+    "docs/SF-P6-007_B2A_ACCEPTANCE.md": "247e88baabd0afd538f88f3bd443d6c88d7625f17d3f6daa074d22de289cc3c8",
+    "docs/SF-P6-007_B2B_UI_ACCEPTANCE.md": "2d13f704e2ea0b4d6c8f3119969f6354d67c3be67d8fe0e6638113fe111f7a3e",
+    "docs/SF-P6-007_B2B_UI_HOTFIX01.md": "8073d82de6b2a75a32a43560d6e25a6e78e26f6d7f8feef81e1d514f60d0c6dd",
+    "docs/SF-P6-007_B2B_UI_HOTFIX02.md": "5b590fdc809878fda3a9895e43552e265b0711e9ed25b3b33aaf9f70f7e26369",
+    "tests/active_query_smoke.gd.uid": "b4c72db5c2cff43373fa95c969191fd8cb690b8160c4c2433c3e799ec2559c9f",
+    "tools/deploy/Dockerfile": "b358145fdad4935272b3edc7b6dfec3e8eed5a628c53725f68e1f22a3b87ae73",
+    "tools/deploy/audit_final_v090.py": "2f394ee9f72aa0acbd00d95fc13cadf0c365d24d1988cf23625553603c8a94ea",
+    "tools/deploy/audit_godot_cross_platform.py": "c121947b75b6ec978e3bb6f2e0ae69ac9f56a052b05f4f4112fc078cf5a1b9a5",
+    "tools/deploy/audit_release_candidate.py": "e0cffa06fb0811f91c93e90ca185698b64488f68f901468aabe1a77a261937d1",
+    "tools/deploy/audit_showcase.py": "b4d2d318fd3f4b9a982802b9126de267f34aa1a7ca175a913b48e204ee130ca9",
+    "tools/deploy/audit_showcase_fixed.py": "6106042829367026ac211518cb775dafab3d5c7593e776db8bfdf70e2f74a63f",
+    "tools/deploy/build_candidate.sh": "adbf29445d2eea31cc51d36b886b9712003f5de9d50d53df26f1b05d581fa720",
+    "tools/deploy/compose.yaml": "2e7fe721c7ba3be6470e2f3034f14859a6ffc88c78429a5a502917cf832a6b35",
+    "tools/deploy/godot_linux_client.gd": "e221e12a083ece044fd07c160d9b8e4e634d008284d7f627c98d8e1065cfb3c7",
+    "tools/deploy/godot_linux_client.gd.uid": "a356914f0cc7cb3feab7ccd5b7b12f1886631c3dab8cde6472177846564c9bd2",
+    "tools/deploy/performance_candidate.py": "257c1500115dd2501ad7f8e034ba03aff23b38897cc57eea9be7c42ccf86508d",
+    "tools/deploy/prepare_snapshot.py": "a0580f2c23bf2ea4f56831eb3274aad5655fe846ded32be6cd3c06289f3fcc56",
+    "tools/deploy/recovery_candidate.py": "c0a97d13c9609ab2b3146e5a4354ba5cacf61058f964fc22d7a4c0ea30bc8e4e",
+    "tools/deploy/replay_candidate.py": "2baa74b643eae54f512c83672a67113bba149b2fa7dd3502e079f15cb9f7a3dd",
+    "tools/deploy/replay_parity.py": "499b3327b27e3e7f9a861626ca43a58e1de13d7ab13aff6ab022af281e0151ed",
+    "tools/deploy/requirements-linux.txt": "fd6be27f4716a823b53530bf97bad8be0614f882aec6399eb3dff92946853d13",
+    "tools/deploy/research_live_linux.gd": "da76784727b66e8ee8131934d34b6f9a120694c7aa2a09ba0e9cbb5f93381b90",
+    "tools/deploy/research_live_linux.gd.uid": "fb3258e6052060880b210eac2bcc5b535818b8f9bb54673aa01a6366b23b8264",
+    "tools/deploy/research_showcase.gd": "bc45a98f8b8888781b4682ff708096f3f925731038bf057c054a908e75fe52c2",
+    "tools/deploy/research_showcase_diagnostic.gd": "a09a7b713c9c0045cb73152bcdbf1b29c12c9e5accad8e8fefdbe2ab36523e48",
+    "tools/deploy/research_showcase_fixed.gd": "b142cef2912076d1d0ca03e318a3e65431ecc45e28488ebf5ba843ba5eb252ea",
+    "tools/deploy/sample_linux_resources.py": "8c61034b8c1cad17b155929e0a7639bc08e24ae9bf2df501ea816e1eddfc5127",
+    "tools/deploy/verify_snapshot.py": "842284f6fafd3884326722ff09cd78afedc4c335e4add9a4b717d6038127ff01",
+    "tools/research/godot_semantic_client.gd.uid": "dfbf3906496c5996c19ee5731bd0c87cafe5ce504c7b4b12518ff84d4c5ee5d7",
+    "tools/research/query_ui.gd.uid": "1bff54d899d5b5d27b6f68a17d69bd85a622b3d9b3daf041901a57fd43e2ca76",
+    "tools/research/render_gold_atlas.gd.uid": "1d89b7272cdce3fb81bebe1511c4dad0c297a02eb2a26ababf14cdc18e290110",
+    "tools/research/test_godot_semantic_client.gd.uid": "f9e094a57d6dad0f652f8627e1879ed656be8447c66733fc496c42fe696f568a",
+    "tools/research/test_semantic_holdout_recorder.gd.uid": "c48b56b334e831daf736310d665cdae254adff34955897db66cbc292bf4e6f8b",
+    "tools/research_active_bidirectional.gd.uid": "c5fda0258cc35d0f6adfb9a5a3e2579253d4679063a9940c7a2ace917f701701",
+    "tools/research_active_capture.gd.uid": "0b0f93354062a4517228948412a0e47754db64ded89db2dd0d9b0e1966a4ad05",
+    "tools/research_active_holdout.gd.uid": "1cfba422dddf7a976b73bb3020fa8a95d7965f32b187efc438718ec45be6de4f",
+    "tools/research_counterfactual.gd.uid": "f7edbd1ee10a54408fa559a91c142c2726a7a926fe2c9e20d058ad87b07c3a67",
+    "tools/research_counterfactual_holdout.gd.uid": "0ccf3a3779450d23f0177487c3cd3286a4a89eb2f32239cce02253cd8339f3ed",
+    "tools/research_live_game.gd.uid": "05c282d330af4f14a78b49985b363b76003136aaf2d6bd807320144c5ea45cda",
+    "tools/research_multi_action.gd.uid": "ec83e3b6a8841a656564da9e767d9e22a4605b4b4b398b06bbeeded58b08ae31",
+    "tools/research_semantic_action.gd.uid": "de6bd2a4e7bc8782be16a071a504b542a84f2f978f679b9d3109e62218c6b3af",
+    "tools/research_semantic_holdout.gd.uid": "a73afc8ea56f6f33db5f520af987ddc9e95eb983f525383773001d986d0a4319"
+  },
+  "stage_paths_sha256": "e1a0dae7507d98bf0009ea91b6655c0d7a56f96af24e3056c850603cd203d2be",
+  "ui_logs": {
+    "linux.log": "381454a3b34854b1416e800b820b16392f9aa9935486d0545b9c78ab92c64706",
+    "windows.log": "61ab32aa78e9dd7dc75160b277ee6f7c58a834b9ee521f5f51080b9e33d8de71"
+  },
+  "ui_original_directory": "D:\\Shadowfall_Handoff_Backup\\showcase_hotfix02_20261126-103214"
+}

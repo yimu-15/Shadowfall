@@ -1,0 +1,31 @@
+{
+  "protocol": "sf-p5-009-frozen-semantic-v1",
+  "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+  "prediction_report_sha256": "6699b10460b9a2614272aff237c13bd2f265cd8300fff24577904c6a770be9a7",
+  "audit_sha256": "db3ffa8831e90e574270741d5ec1dc19f9e717d29556f9f94d08bb239c2c8dd0",
+  "source_run": "semantic_holdout_holdout_c796f2da0583e251c462681a8d1b7b31",
+  "rows": 3532800,
+  "samples": 4800,
+  "contexts": 12,
+  "counts": {
+    "metrics": 736,
+    "context_metrics": 8832,
+    "layout_metrics": 2944,
+    "layout_family_metrics": 1472,
+    "action_metrics": 2944,
+    "stratum_metrics": 18400,
+    "balanced_contrasts": 2944,
+    "paired_bootstrap": 30
+  },
+  "file_sha256": {
+    "action_metrics.csv": "3794e11bd5290346157cc05be2911c765ca65e873b5a58910e7add2dfc8e20b6",
+    "balanced_contrasts.csv": "8bfdfd745066a6ddfc6c8e13dc2b3f4ad82d46b3ae808177649f4f62b5f6abad",
+    "context_metrics.csv": "0673e128e9a2e490b3507ec17de77d5d97be154766b63610965af4bf75dd5549",
+    "layout_family_metrics.csv": "2304b07a2c52ffb25c4980c32aa42d319623de2ea95c903e9a4ed77229ee03c5",
+    "layout_metrics.csv": "e4a6671762f6f05cae5eff1d4daaefb367c3cc6a6012817bbdefa7c0b16efe15",
+    "metrics.csv": "b8175b5137331cc3b16a2b7e691d87458d6375f2c7616e84cbff09f66447526d",
+    "paired_bootstrap.csv": "f2f4b5d506bd83627a2d361079765b0ee735a10bf03035dc3751815e2404a582",
+    "stratum_metrics.csv": "e941a80a5072254566ecb882a2a59d0cfad7c9e849b56c6ed12be2607e7d6bc0"
+  },
+  "note": "Frozen holdout evaluation; no refitting; costs hypothetical, paired context bootstrap descriptive. Strata reweighted using prespecified prior vertices. Novel layouts contain same item catalog, not unseen actions. No population guarantee."
+}

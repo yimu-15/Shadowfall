@@ -1,0 +1,5 @@
+# API-only dependencies; retain the frozen scientific runtime unchanged.
+fastapi==0.128.2
+uvicorn==0.48.0
+httpx==0.28.1
+pydantic==2.13.5

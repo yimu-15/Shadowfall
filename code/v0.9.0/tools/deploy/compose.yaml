@@ -1,0 +1,25 @@
+services:
+  semantic:
+    image: ${SF_IMAGE:?runtime image required}
+    pull_policy: never
+    user: "${SF_UID:?uid required}:${SF_GID:?gid required}"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:8766:8765"
+    volumes:
+      - type: bind
+        source: ${SF_PROJECT:?snapshot required}
+        target: /app/project
+        read_only: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,json; h=json.load(urllib.request.urlopen('http://127.0.0.1:8765/health',timeout=5)); assert h['status']=='ok' and h['freeze_sha256']=='6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa'"]
+      interval: 30s
+      timeout: 8s
+      retries: 3
+      start_period: 30s

@@ -1,0 +1,13 @@
+Protocol,Policy,Full risk,SR (%),Cov. (%),Bag queries
+LOCO,Static,0.230000,0.0,0.000,0
+LOCO,Fixed bag,0.173750,60.0,43.125,1200
+LOCO,Active,0.173750,60.0,43.125,1200
+LOCO,Active gate,0.173750,60.0,43.125,1200
+LOAO,Static,0.230000,0.0,0.000,0
+LOAO,Fixed bag,0.211250,30.0,24.375,1200
+LOAO,Active,0.203750,30.0,24.375,900
+LOAO,Active gate,0.203750,30.0,24.375,900
+Joint,Static,0.230000,0.0,0.000,0
+Joint,Fixed bag,0.211250,30.0,24.375,1200
+Joint,Active,0.203750,30.0,24.375,900
+Joint,Active gate,0.203750,30.0,24.375,900

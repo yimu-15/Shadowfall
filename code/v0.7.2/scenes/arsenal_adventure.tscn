@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://scenes/story_adventure.tscn" id="1"]
+[node name="ArsenalAdventure" instance=ExtResource("1")]
+expanded_gear_mode = true

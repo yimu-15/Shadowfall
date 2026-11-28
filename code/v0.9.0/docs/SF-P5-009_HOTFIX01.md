@@ -1,0 +1,7 @@
+# SF-P5-009 v0.7.2 Hotfix 01 — holdout recorder compatibility
+
+First smoke abort: context 18, sell, layout 2, clean, dropped; T08 recorder.valid=false, one request and one truth. Original freeze SHA d60e5c24630bbf831daa618594230ccf5a093f8cd29a7f24c3b710410e5f9bb4. Historical MultiRecorder accepts only slots 0 and 3. Holdout uses slots 0, 3, 2, 6.
+
+The holdout-specific recorder validates all four slots, exact payload shape/types, scheduled action, request/truth cardinality, action ID and boolean outcome. Public schema unchanged; Python holdout auditor already accepts these four slots. Headless gateway regression test covers 64 checks (32 valid combinations, 18 invalid slots, 9 malformed requests, 5 integrity checks). No algorithm, fixture, prior, loss, decoder, strategy or evaluator changes.
+
+Preserve original incomplete smoke and freeze bundle under ignored archive directory. No formal capture or predictions permitted before repair. Commit capture-only fix, regenerate bundle from same accepted development data using existing freeze command, require exact equality of old/new spec, templates, tables, runtime and development provenance before fresh smoke. Bundle SHA and capture commit must change; retain both. Do not override check(), modify historical data, delete incomplete captures or selectively recapture rows. New complete smoke required before formal capture. Static verification and Python synthetic tests do not replace the Godot regression test and real smoke on Windows.

@@ -1,0 +1,1 @@
+Tables 1–4 are the author-provided manuscript CSVs. Table 5 uses the formal paired-bootstrap CSV for uniform_p0.5, C0 and risk_plus_prebag. Table 6 transcribes the current manuscript, with paired results in a separate column. Repeated engineering sessions share one host and workload.

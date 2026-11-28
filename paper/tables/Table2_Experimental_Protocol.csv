@@ -1,0 +1,12 @@
+Configuration,Development,Holdout
+Contexts,6,12
+Action categories,4,4
+Layout combinations,2,4
+Disturbance modes,5,5
+Semantic interventions,5,5
+Matched groups,240,960
+Successful samples,240,960
+Unsuccessful samples,960,3840
+Total samples,1200,4800
+RGB observations,6000,24000
+Success prevalence (%),20,20

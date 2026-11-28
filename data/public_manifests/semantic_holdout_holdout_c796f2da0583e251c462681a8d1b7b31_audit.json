@@ -1,0 +1,3645 @@
+{
+  "schema": "sf-semantic-holdout-1",
+  "split": "holdout",
+  "source_run": "semantic_holdout_holdout_c796f2da0583e251c462681a8d1b7b31",
+  "contexts": 12,
+  "samples": 4800,
+  "matched_sets": 960,
+  "arms": [
+    "success",
+    "dropped",
+    "partial",
+    "wrong",
+    "nuisance"
+  ],
+  "successes": 960,
+  "negatives": 3840,
+  "public_frames": 24000,
+  "queries": 9600,
+  "capture_commit_supplied": "c7ced5886ea37d7393a5993a6f494b30faecc9aa",
+  "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+  "actions": [
+    "buy",
+    "sell",
+    "equip",
+    "use_potion"
+  ],
+  "pooled": {
+    "pre_shop_only": {
+      "samples": 4800,
+      "groups": 192,
+      "ambiguous_samples": 4800,
+      "min_errors": 960,
+      "empirical_error": 0.2,
+      "zero_error_coverage": 0.0
+    },
+    "pre_bag_only": {
+      "samples": 4800,
+      "groups": 192,
+      "ambiguous_samples": 4800,
+      "min_errors": 960,
+      "empirical_error": 0.2,
+      "zero_error_coverage": 0.0
+    },
+    "pre_both": {
+      "samples": 4800,
+      "groups": 192,
+      "ambiguous_samples": 4800,
+      "min_errors": 960,
+      "empirical_error": 0.2,
+      "zero_error_coverage": 0.0
+    },
+    "initial_shop": {
+      "samples": 4800,
+      "groups": 756,
+      "ambiguous_samples": 4356,
+      "min_errors": 912,
+      "empirical_error": 0.19,
+      "zero_error_coverage": 0.0925
+    },
+    "initial": {
+      "samples": 4800,
+      "groups": 756,
+      "ambiguous_samples": 4356,
+      "min_errors": 912,
+      "empirical_error": 0.19,
+      "zero_error_coverage": 0.0925
+    },
+    "bag": {
+      "samples": 4800,
+      "groups": 1692,
+      "ambiguous_samples": 2496,
+      "min_errors": 384,
+      "empirical_error": 0.08,
+      "zero_error_coverage": 0.48
+    },
+    "shop": {
+      "samples": 4800,
+      "groups": 1320,
+      "ambiguous_samples": 3468,
+      "min_errors": 816,
+      "empirical_error": 0.17,
+      "zero_error_coverage": 0.2775
+    },
+    "both": {
+      "samples": 4800,
+      "groups": 2988,
+      "ambiguous_samples": 2052,
+      "min_errors": 336,
+      "empirical_error": 0.07,
+      "zero_error_coverage": 0.5725
+    }
+  },
+  "by_regime": {
+    "clean": {
+      "pre_shop_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 960,
+        "groups": 756,
+        "ambiguous_samples": 288,
+        "min_errors": 144,
+        "empirical_error": 0.15,
+        "zero_error_coverage": 0.7
+      },
+      "initial": {
+        "samples": 960,
+        "groups": 756,
+        "ambiguous_samples": 288,
+        "min_errors": 144,
+        "empirical_error": 0.15,
+        "zero_error_coverage": 0.7
+      },
+      "bag": {
+        "samples": 960,
+        "groups": 960,
+        "ambiguous_samples": 0,
+        "min_errors": 0,
+        "empirical_error": 0.0,
+        "zero_error_coverage": 1.0
+      },
+      "shop": {
+        "samples": 960,
+        "groups": 756,
+        "ambiguous_samples": 288,
+        "min_errors": 144,
+        "empirical_error": 0.15,
+        "zero_error_coverage": 0.7
+      },
+      "both": {
+        "samples": 960,
+        "groups": 960,
+        "ambiguous_samples": 0,
+        "min_errors": 0,
+        "empirical_error": 0.0,
+        "zero_error_coverage": 1.0
+      }
+    },
+    "transient": {
+      "pre_shop_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "bag": {
+        "samples": 960,
+        "groups": 960,
+        "ambiguous_samples": 0,
+        "min_errors": 0,
+        "empirical_error": 0.0,
+        "zero_error_coverage": 1.0
+      },
+      "shop": {
+        "samples": 960,
+        "groups": 756,
+        "ambiguous_samples": 288,
+        "min_errors": 144,
+        "empirical_error": 0.15,
+        "zero_error_coverage": 0.7
+      },
+      "both": {
+        "samples": 960,
+        "groups": 960,
+        "ambiguous_samples": 0,
+        "min_errors": 0,
+        "empirical_error": 0.0,
+        "zero_error_coverage": 1.0
+      }
+    },
+    "shop_persistent": {
+      "pre_shop_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "bag": {
+        "samples": 960,
+        "groups": 960,
+        "ambiguous_samples": 0,
+        "min_errors": 0,
+        "empirical_error": 0.0,
+        "zero_error_coverage": 1.0
+      },
+      "shop": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "both": {
+        "samples": 960,
+        "groups": 960,
+        "ambiguous_samples": 0,
+        "min_errors": 0,
+        "empirical_error": 0.0,
+        "zero_error_coverage": 1.0
+      }
+    },
+    "bag_persistent": {
+      "pre_shop_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "bag": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "shop": {
+        "samples": 960,
+        "groups": 756,
+        "ambiguous_samples": 288,
+        "min_errors": 144,
+        "empirical_error": 0.15,
+        "zero_error_coverage": 0.7
+      },
+      "both": {
+        "samples": 960,
+        "groups": 756,
+        "ambiguous_samples": 288,
+        "min_errors": 144,
+        "empirical_error": 0.15,
+        "zero_error_coverage": 0.7
+      }
+    },
+    "global_persistent": {
+      "pre_shop_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "bag": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "shop": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "both": {
+        "samples": 960,
+        "groups": 192,
+        "ambiguous_samples": 960,
+        "min_errors": 192,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      }
+    }
+  },
+  "by_layout": {
+    "0": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 216,
+        "ambiguous_samples": 1032,
+        "min_errors": 204,
+        "empirical_error": 0.17,
+        "zero_error_coverage": 0.14
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 216,
+        "ambiguous_samples": 1032,
+        "min_errors": 204,
+        "empirical_error": 0.17,
+        "zero_error_coverage": 0.14
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 432,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 384,
+        "ambiguous_samples": 696,
+        "min_errors": 132,
+        "empirical_error": 0.11,
+        "zero_error_coverage": 0.42
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 792,
+        "ambiguous_samples": 456,
+        "min_errors": 60,
+        "empirical_error": 0.05,
+        "zero_error_coverage": 0.62
+      }
+    },
+    "1": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 180,
+        "ambiguous_samples": 1116,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.07
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 180,
+        "ambiguous_samples": 1116,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.07
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 420,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 312,
+        "ambiguous_samples": 948,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.21
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 732,
+        "ambiguous_samples": 540,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.55
+      }
+    },
+    "2": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 180,
+        "ambiguous_samples": 1092,
+        "min_errors": 228,
+        "empirical_error": 0.19,
+        "zero_error_coverage": 0.09
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 180,
+        "ambiguous_samples": 1092,
+        "min_errors": 228,
+        "empirical_error": 0.19,
+        "zero_error_coverage": 0.09
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 420,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 312,
+        "ambiguous_samples": 876,
+        "min_errors": 204,
+        "empirical_error": 0.17,
+        "zero_error_coverage": 0.27
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 732,
+        "ambiguous_samples": 516,
+        "min_errors": 84,
+        "empirical_error": 0.07,
+        "zero_error_coverage": 0.57
+      }
+    },
+    "3": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 180,
+        "ambiguous_samples": 1116,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.07
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 180,
+        "ambiguous_samples": 1116,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.07
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 420,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 312,
+        "ambiguous_samples": 948,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.21
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 732,
+        "ambiguous_samples": 540,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.55
+      }
+    }
+  },
+  "by_action": {
+    "buy": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 192,
+        "ambiguous_samples": 1104,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.08
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 192,
+        "ambiguous_samples": 1104,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.08
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 432,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 336,
+        "ambiguous_samples": 912,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.24
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 768,
+        "ambiguous_samples": 528,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.56
+      }
+    },
+    "sell": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 204,
+        "ambiguous_samples": 1080,
+        "min_errors": 228,
+        "empirical_error": 0.19,
+        "zero_error_coverage": 0.1
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 204,
+        "ambiguous_samples": 1080,
+        "min_errors": 228,
+        "empirical_error": 0.19,
+        "zero_error_coverage": 0.1
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 432,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 360,
+        "ambiguous_samples": 840,
+        "min_errors": 204,
+        "empirical_error": 0.17,
+        "zero_error_coverage": 0.3
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 780,
+        "ambiguous_samples": 504,
+        "min_errors": 84,
+        "empirical_error": 0.07,
+        "zero_error_coverage": 0.58
+      }
+    },
+    "equip": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 192,
+        "ambiguous_samples": 1056,
+        "min_errors": 216,
+        "empirical_error": 0.18,
+        "zero_error_coverage": 0.12
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 192,
+        "ambiguous_samples": 1056,
+        "min_errors": 216,
+        "empirical_error": 0.18,
+        "zero_error_coverage": 0.12
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 432,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 336,
+        "ambiguous_samples": 768,
+        "min_errors": 168,
+        "empirical_error": 0.14,
+        "zero_error_coverage": 0.36
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 768,
+        "ambiguous_samples": 480,
+        "min_errors": 72,
+        "empirical_error": 0.06,
+        "zero_error_coverage": 0.6
+      }
+    },
+    "use_potion": {
+      "pre_shop_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_bag_only": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "pre_both": {
+        "samples": 1200,
+        "groups": 48,
+        "ambiguous_samples": 1200,
+        "min_errors": 240,
+        "empirical_error": 0.2,
+        "zero_error_coverage": 0.0
+      },
+      "initial_shop": {
+        "samples": 1200,
+        "groups": 168,
+        "ambiguous_samples": 1116,
+        "min_errors": 228,
+        "empirical_error": 0.19,
+        "zero_error_coverage": 0.07
+      },
+      "initial": {
+        "samples": 1200,
+        "groups": 168,
+        "ambiguous_samples": 1116,
+        "min_errors": 228,
+        "empirical_error": 0.19,
+        "zero_error_coverage": 0.07
+      },
+      "bag": {
+        "samples": 1200,
+        "groups": 396,
+        "ambiguous_samples": 624,
+        "min_errors": 96,
+        "empirical_error": 0.08,
+        "zero_error_coverage": 0.48
+      },
+      "shop": {
+        "samples": 1200,
+        "groups": 288,
+        "ambiguous_samples": 948,
+        "min_errors": 204,
+        "empirical_error": 0.17,
+        "zero_error_coverage": 0.21
+      },
+      "both": {
+        "samples": 1200,
+        "groups": 672,
+        "ambiguous_samples": 540,
+        "min_errors": 84,
+        "empirical_error": 0.07,
+        "zero_error_coverage": 0.55
+      }
+    }
+  },
+  "by_action_regime": {
+    "buy": {
+      "clean": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 96,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 96,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 96,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "transient": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 96,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "shop_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "bag_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 96,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "both": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 96,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        }
+      },
+      "global_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        }
+      }
+    },
+    "sell": {
+      "clean": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 204,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 204,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 204,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "transient": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 204,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "shop_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "bag_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 204,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "both": {
+          "samples": 240,
+          "groups": 204,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        }
+      },
+      "global_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        }
+      }
+    },
+    "equip": {
+      "clean": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 48,
+          "min_errors": 24,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.8
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 48,
+          "min_errors": 24,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.8
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 48,
+          "min_errors": 24,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.8
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "transient": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 48,
+          "min_errors": 24,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.8
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "shop_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "bag_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 48,
+          "min_errors": 24,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.8
+        },
+        "both": {
+          "samples": 240,
+          "groups": 192,
+          "ambiguous_samples": 48,
+          "min_errors": 24,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.8
+        }
+      },
+      "global_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        }
+      }
+    },
+    "use_potion": {
+      "clean": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 168,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 168,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 168,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "transient": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 168,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "shop_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 240,
+          "ambiguous_samples": 0,
+          "min_errors": 0,
+          "empirical_error": 0.0,
+          "zero_error_coverage": 1.0
+        }
+      },
+      "bag_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 168,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        },
+        "both": {
+          "samples": 240,
+          "groups": 168,
+          "ambiguous_samples": 72,
+          "min_errors": 36,
+          "empirical_error": 0.15,
+          "zero_error_coverage": 0.7
+        }
+      },
+      "global_persistent": {
+        "pre_shop_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "initial": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "bag": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "shop": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        },
+        "both": {
+          "samples": 240,
+          "groups": 48,
+          "ambiguous_samples": 240,
+          "min_errors": 48,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.0
+        }
+      }
+    }
+  },
+  "manifest_sha256": {
+    "public\\observations.jsonl": "d53e41b6f94b93f461d6cc26d1f2346f50a6c224dc8374e6b8c2f2d934d97546",
+    "private\\truth.jsonl": "5e861fb07602efc3746ea0ace26337faae6a617511eb62f9a04751ede4c099fc",
+    "private\\run.jsonl": "60a8e6ff1508fef9d9238e035155f3c0e2388509d5a35b91afb02c20002dd9d1"
+  },
+  "balanced_contrasts": {
+    "dropped": {
+      "pooled": {
+        "pre_shop_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 1920,
+          "groups": 384,
+          "ambiguous_samples": 1728,
+          "min_errors": 768,
+          "empirical_error": 0.4,
+          "zero_error_coverage": 0.1
+        },
+        "initial": {
+          "samples": 1920,
+          "groups": 384,
+          "ambiguous_samples": 1728,
+          "min_errors": 768,
+          "empirical_error": 0.4,
+          "zero_error_coverage": 0.1
+        },
+        "bag": {
+          "samples": 1920,
+          "groups": 576,
+          "ambiguous_samples": 1344,
+          "min_errors": 384,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.3
+        },
+        "shop": {
+          "samples": 1920,
+          "groups": 576,
+          "ambiguous_samples": 1344,
+          "min_errors": 384,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.3
+        },
+        "both": {
+          "samples": 1920,
+          "groups": 960,
+          "ambiguous_samples": 1152,
+          "min_errors": 192,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.4
+        }
+      },
+      "by_action": {
+        "buy": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "both": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 288,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.4
+          }
+        },
+        "sell": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "both": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 288,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.4
+          }
+        },
+        "equip": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "both": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 288,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.4
+          }
+        },
+        "use_potion": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 432,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.1
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 336,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.3
+          },
+          "both": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 288,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.4
+          }
+        }
+      }
+    },
+    "partial": {
+      "pooled": {
+        "pre_shop_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 1920,
+          "groups": 432,
+          "ambiguous_samples": 1824,
+          "min_errors": 912,
+          "empirical_error": 0.475,
+          "zero_error_coverage": 0.05
+        },
+        "initial": {
+          "samples": 1920,
+          "groups": 432,
+          "ambiguous_samples": 1824,
+          "min_errors": 912,
+          "empirical_error": 0.475,
+          "zero_error_coverage": 0.05
+        },
+        "bag": {
+          "samples": 1920,
+          "groups": 960,
+          "ambiguous_samples": 768,
+          "min_errors": 384,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "shop": {
+          "samples": 1920,
+          "groups": 672,
+          "ambiguous_samples": 1632,
+          "min_errors": 816,
+          "empirical_error": 0.425,
+          "zero_error_coverage": 0.15
+        },
+        "both": {
+          "samples": 1920,
+          "groups": 1584,
+          "ambiguous_samples": 672,
+          "min_errors": 336,
+          "empirical_error": 0.175,
+          "zero_error_coverage": 0.65
+        }
+      },
+      "by_action": {
+        "buy": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 96,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "both": {
+            "samples": 480,
+            "groups": 384,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          }
+        },
+        "sell": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 108,
+            "ambiguous_samples": 456,
+            "min_errors": 228,
+            "empirical_error": 0.475,
+            "zero_error_coverage": 0.05
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 108,
+            "ambiguous_samples": 456,
+            "min_errors": 228,
+            "empirical_error": 0.475,
+            "zero_error_coverage": 0.05
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 168,
+            "ambiguous_samples": 408,
+            "min_errors": 204,
+            "empirical_error": 0.425,
+            "zero_error_coverage": 0.15
+          },
+          "both": {
+            "samples": 480,
+            "groups": 396,
+            "ambiguous_samples": 168,
+            "min_errors": 84,
+            "empirical_error": 0.175,
+            "zero_error_coverage": 0.65
+          }
+        },
+        "equip": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 120,
+            "ambiguous_samples": 432,
+            "min_errors": 216,
+            "empirical_error": 0.45,
+            "zero_error_coverage": 0.1
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 120,
+            "ambiguous_samples": 432,
+            "min_errors": 216,
+            "empirical_error": 0.45,
+            "zero_error_coverage": 0.1
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 192,
+            "ambiguous_samples": 336,
+            "min_errors": 168,
+            "empirical_error": 0.35,
+            "zero_error_coverage": 0.3
+          },
+          "both": {
+            "samples": 480,
+            "groups": 408,
+            "ambiguous_samples": 144,
+            "min_errors": 72,
+            "empirical_error": 0.15,
+            "zero_error_coverage": 0.7
+          }
+        },
+        "use_potion": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 108,
+            "ambiguous_samples": 456,
+            "min_errors": 228,
+            "empirical_error": 0.475,
+            "zero_error_coverage": 0.05
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 108,
+            "ambiguous_samples": 456,
+            "min_errors": 228,
+            "empirical_error": 0.475,
+            "zero_error_coverage": 0.05
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 168,
+            "ambiguous_samples": 408,
+            "min_errors": 204,
+            "empirical_error": 0.425,
+            "zero_error_coverage": 0.15
+          },
+          "both": {
+            "samples": 480,
+            "groups": 396,
+            "ambiguous_samples": 168,
+            "min_errors": 84,
+            "empirical_error": 0.175,
+            "zero_error_coverage": 0.65
+          }
+        }
+      }
+    },
+    "wrong": {
+      "pooled": {
+        "pre_shop_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 1920,
+          "groups": 540,
+          "ambiguous_samples": 1572,
+          "min_errors": 768,
+          "empirical_error": 0.4,
+          "zero_error_coverage": 0.18125
+        },
+        "initial": {
+          "samples": 1920,
+          "groups": 540,
+          "ambiguous_samples": 1572,
+          "min_errors": 768,
+          "empirical_error": 0.4,
+          "zero_error_coverage": 0.18125
+        },
+        "bag": {
+          "samples": 1920,
+          "groups": 924,
+          "ambiguous_samples": 768,
+          "min_errors": 384,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "shop": {
+          "samples": 1920,
+          "groups": 888,
+          "ambiguous_samples": 876,
+          "min_errors": 384,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.54375
+        },
+        "both": {
+          "samples": 1920,
+          "groups": 1620,
+          "ambiguous_samples": 420,
+          "min_errors": 192,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.78125
+        }
+      },
+      "by_action": {
+        "buy": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "both": {
+            "samples": 480,
+            "groups": 432,
+            "ambiguous_samples": 96,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.8
+          }
+        },
+        "sell": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "both": {
+            "samples": 480,
+            "groups": 432,
+            "ambiguous_samples": 96,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.8
+          }
+        },
+        "equip": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "both": {
+            "samples": 480,
+            "groups": 432,
+            "ambiguous_samples": 96,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.8
+          }
+        },
+        "use_potion": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 108,
+            "ambiguous_samples": 420,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.125
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 108,
+            "ambiguous_samples": 420,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.125
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 204,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 168,
+            "ambiguous_samples": 300,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.375
+          },
+          "both": {
+            "samples": 480,
+            "groups": 324,
+            "ambiguous_samples": 132,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.725
+          }
+        }
+      }
+    },
+    "nuisance": {
+      "pooled": {
+        "pre_shop_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_bag_only": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "pre_both": {
+          "samples": 1920,
+          "groups": 192,
+          "ambiguous_samples": 1920,
+          "min_errors": 960,
+          "empirical_error": 0.5,
+          "zero_error_coverage": 0.0
+        },
+        "initial_shop": {
+          "samples": 1920,
+          "groups": 576,
+          "ambiguous_samples": 1536,
+          "min_errors": 768,
+          "empirical_error": 0.4,
+          "zero_error_coverage": 0.2
+        },
+        "initial": {
+          "samples": 1920,
+          "groups": 576,
+          "ambiguous_samples": 1536,
+          "min_errors": 768,
+          "empirical_error": 0.4,
+          "zero_error_coverage": 0.2
+        },
+        "bag": {
+          "samples": 1920,
+          "groups": 960,
+          "ambiguous_samples": 768,
+          "min_errors": 384,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "shop": {
+          "samples": 1920,
+          "groups": 960,
+          "ambiguous_samples": 768,
+          "min_errors": 384,
+          "empirical_error": 0.2,
+          "zero_error_coverage": 0.6
+        },
+        "both": {
+          "samples": 1920,
+          "groups": 1728,
+          "ambiguous_samples": 384,
+          "min_errors": 192,
+          "empirical_error": 0.1,
+          "zero_error_coverage": 0.8
+        }
+      },
+      "by_action": {
+        "buy": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "both": {
+            "samples": 480,
+            "groups": 432,
+            "ambiguous_samples": 96,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.8
+          }
+        },
+        "sell": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "both": {
+            "samples": 480,
+            "groups": 432,
+            "ambiguous_samples": 96,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.8
+          }
+        },
+        "equip": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "both": {
+            "samples": 480,
+            "groups": 432,
+            "ambiguous_samples": 96,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.8
+          }
+        },
+        "use_potion": {
+          "pre_shop_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_bag_only": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "pre_both": {
+            "samples": 480,
+            "groups": 48,
+            "ambiguous_samples": 480,
+            "min_errors": 240,
+            "empirical_error": 0.5,
+            "zero_error_coverage": 0.0
+          },
+          "initial_shop": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "initial": {
+            "samples": 480,
+            "groups": 144,
+            "ambiguous_samples": 384,
+            "min_errors": 192,
+            "empirical_error": 0.4,
+            "zero_error_coverage": 0.2
+          },
+          "bag": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "shop": {
+            "samples": 480,
+            "groups": 240,
+            "ambiguous_samples": 192,
+            "min_errors": 96,
+            "empirical_error": 0.2,
+            "zero_error_coverage": 0.6
+          },
+          "both": {
+            "samples": 480,
+            "groups": 432,
+            "ambiguous_samples": 96,
+            "min_errors": 48,
+            "empirical_error": 0.1,
+            "zero_error_coverage": 0.8
+          }
+        }
+      }
+    }
+  },
+  "note": "Matched five-arm synthetic authority interventions; success prevalence 1/5; balanced contrasts reuse successes and are not independent. All receipts masked, heal popup suppressed, fixed-order offline queries, empirical RGB bounds not model test performance.",
+  "against": [
+    {
+      "run": "semantic_action_dev_dc8db586827577be5eb28af353a837f4",
+      "exact_rgb_overlap": 0
+    },
+    {
+      "run": "semantic_action_smoke_16cd667d3b0263a7146c0cc91de38b0e",
+      "exact_rgb_overlap": 0
+    },
+    {
+      "run": "semantic_holdout_smoke_d61317f5c44a6106a53e6c0b2bb85979",
+      "exact_rgb_overlap": 0
+    }
+  ]
+}

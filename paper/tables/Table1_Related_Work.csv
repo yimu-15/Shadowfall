@@ -1,0 +1,11 @@
+Study,Research focus,Core mechanism
+OSWorld [20],GUI task evaluation,Execution-based assessment
+AndroidWorld [16],Interactive agent benchmarking,Programmatic state evaluation
+GUI-Reflection [18],Interaction reliability,Self-reflection and correction
+BacktrackAgent [19],Error recovery,Verification and backtracking
+VeriGUI [23],Action-effect verification,Outcome verification and self-correction
+VisCritic [14],Step-level assessment,Visual state comparison
+VAGEN [5],Interactive verification,Proactive environment probing
+OSCaR [12],Object state understanding,Multimodal state-change reasoning
+Valancius et al. [17],Active feature acquisition,Non-greedy acquisition policy
+Ours,Semantic identifiability,Ternary relational constraints and cost-sensitive selective verification

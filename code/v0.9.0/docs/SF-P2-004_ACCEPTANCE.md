@@ -1,0 +1,4 @@
+# SF-P2-004 v0.2.3 — story and quest acceptance
+Base: v0.2.2 / e3f7a6a. Main scene story_adventure.tscn. All ten historical test scripts unchanged. New quest_smoke: 64 checks expected, total 528. No Godot execution performed in packaging environment.
+
+Manual: start in town; E near elder opens dialogue; J opens journal remotely but cannot accept/claim; W/S and arrows select, B/J/E close; accept first main and optional side quests; clear first camp; return and claim exactly 20 gold and 18 XP, duplicate rejected; accept second, clear another distinct camp (previous clears count), claim; accept third, clear all dungeon rooms, return and claim; check hunt and survey progress, equip rare+ gear and claim without consuming it; unequipping before claim removes eligibility; full bag does not prevent gold/XP reward; death closes journal, no new claim; existing exploration, loot, NPC interactions still work; R resets quests. Boss remains preview only.

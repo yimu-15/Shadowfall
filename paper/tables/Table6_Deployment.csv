@@ -1,0 +1,14 @@
+Evaluation,Metric,Windows,Linux,Paired result
+Throughput,Concurrency 1 (sessions/s),10.463,14.102,
+Throughput,Concurrency 2 (sessions/s),12.965,15.615,
+Throughput,Concurrency 4 (sessions/s),13.914,15.536,
+Throughput,Concurrency 8 (sessions/s),13.664,15.451,
+Complete-session latency,"Concurrency 1, P95 (ms)",126.606,86.782,
+Complete-session latency,"Concurrency 2, P95 (ms)",198.739,143.877,
+Complete-session latency,"Concurrency 4, P95 (ms)",342.647,287.531,
+Complete-session latency,"Concurrency 8, P95 (ms)",658.530,562.590,
+Session expiration,Idle TTL (s),300,300,
+Cross-platform consistency,Paired behavior fields,,,384/384
+Live verification,Paired decisions,,,8/8
+Visual consistency,Logged RGB fingerprints,,,32/32
+Manual recovery,Successful restart trials,,3/3,

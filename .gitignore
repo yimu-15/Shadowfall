@@ -1,0 +1,8 @@
+.godot/
+__pycache__/
+.venv/
+.env
+*.zip
+*.key
+*.pem
+private/

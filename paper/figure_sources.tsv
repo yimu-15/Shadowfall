@@ -1,0 +1,8 @@
+figure	source
+Figure1	data/public_manifests/semantic_holdout_holdout_c796f2da0583e251c462681a8d1b7b31/public/observations.jsonl (public manifest only)
+Figure2	code/v0.7.2/
+Figure3	data/public_manifests/semantic_holdout_holdout_c796f2da0583e251c462681a8d1b7b31_audit.json
+Figure4	results/P5-008F-B/dev_de4c310c0a2940b4b651c7fe801b0816/
+Figure5	results/P5-009/predict_b99a0c011aa24b7c9d081657cb30ac53/evaluation/
+Figure6	results/P5-009/predict_b99a0c011aa24b7c9d081657cb30ac53/evaluation/layout_family_metrics.csv
+Figure7	results/P6/

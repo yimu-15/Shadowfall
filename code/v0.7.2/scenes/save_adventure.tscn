@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://scenes/ending_adventure.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/world/save_adventure.gd" id="2"]
+[node name="SaveAdventure" instance=ExtResource("1")]
+script = ExtResource("2")
+adventure_mode = true
+exploration_mode = true
+dungeon_mode = true
+quest_mode = true
+expanded_gear_mode = true
+presentation_mode = true
+boss_mode = true
+ending_mode = true

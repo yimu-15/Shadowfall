@@ -1,0 +1,247 @@
+{
+  "protocol": "sf-p6-006-d-recovery-v1",
+  "parity_report_sha256": "7555f8b41e94127c73264657deafef4d15a53cd013a284ba2b19c974b09a6b50",
+  "stress_source_sha256": "3df08213a67e01ecf859ed67cc3d062b4ae22137e0908332e40d3a7de5d99a6c",
+  "client_source_sha256": "c0a97d13c9609ab2b3146e5a4354ba5cacf61058f964fc22d7a4c0ea30bc8e4e",
+  "image_id": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+  "ttl_seconds": 300,
+  "ttl_platforms": [
+    "windows",
+    "linux"
+  ],
+  "ttl_results": [
+    {
+      "event": "ttl_created",
+      "utc": "2026-11-26T01:06:03.094422+00:00",
+      "platform": "windows",
+      "idle_id": "8322b7dccfea4ca4b29a6b40504efc66",
+      "control_id": "a90b5455d2e344f1b6fac5edec3f6e19"
+    },
+    {
+      "event": "ttl_created",
+      "utc": "2026-11-26T01:06:03.096928+00:00",
+      "platform": "linux",
+      "idle_id": "183796a17d6249578af9420dd61deeae",
+      "control_id": "005504dc9ab24ea18577d8c6e17dbf3a"
+    },
+    {
+      "event": "ttl_before_expiry",
+      "utc": "2026-11-26T01:10:43.120181+00:00",
+      "platform": "windows",
+      "idle_age_lower_s": 280.0,
+      "idle_age_upper_s": 280.0310000000027,
+      "sessions": 2,
+      "control_refreshed": true
+    },
+    {
+      "event": "ttl_before_expiry",
+      "utc": "2026-11-26T01:10:43.165845+00:00",
+      "platform": "linux",
+      "idle_age_lower_s": 280.0310000000027,
+      "idle_age_upper_s": 280.07799999999406,
+      "sessions": 2,
+      "control_refreshed": true
+    },
+    {
+      "event": "ttl_after_expiry",
+      "utc": "2026-11-26T01:11:08.116631+00:00",
+      "platform": "windows",
+      "idle_status": 404,
+      "idle_age_lower_s": 305.0,
+      "idle_age_upper_s": 305.0149999999994,
+      "control_status": 200,
+      "control_refresh_age_upper_s": 25.031000000002678,
+      "sessions_after_release": 0
+    },
+    {
+      "event": "ttl_recovery",
+      "utc": "2026-11-26T01:11:08.251790+00:00",
+      "platform": "windows",
+      "reference_replay": {
+        "platform": "windows",
+        "sample_id": "000c88c56baa064ac7b1ec3ccd5f921f",
+        "session_id": "c8aae1e3cdb74b8e908575e0db5ec411",
+        "frames": "pre_bag;pre_shop;post_shop;inspect_bag",
+        "action": 2,
+        "bag_queries": 1,
+        "shop_queries": 0,
+        "prebag_reads": 1,
+        "observation_cost": 0.06,
+        "processing_ns": 96737600
+      }
+    },
+    {
+      "event": "ttl_after_expiry",
+      "utc": "2026-11-26T01:11:08.289241+00:00",
+      "platform": "linux",
+      "idle_status": 404,
+      "idle_age_lower_s": 305.1560000000027,
+      "idle_age_upper_s": 305.18700000000536,
+      "control_status": 200,
+      "control_refresh_age_upper_s": 25.171999999991385,
+      "sessions_after_release": 0
+    },
+    {
+      "event": "ttl_recovery",
+      "utc": "2026-11-26T01:11:08.578219+00:00",
+      "platform": "linux",
+      "reference_replay": {
+        "platform": "linux",
+        "sample_id": "000c88c56baa064ac7b1ec3ccd5f921f",
+        "session_id": "a98f0feafa3c4aa0bda0e85be844347b",
+        "frames": "pre_bag;pre_shop;post_shop;inspect_bag",
+        "action": 2,
+        "bag_queries": 1,
+        "shop_queries": 0,
+        "prebag_reads": 1,
+        "observation_cost": 0.06,
+        "processing_ns": 261381963
+      }
+    }
+  ],
+  "crash_trials": [
+    {
+      "event": "crash_recovery",
+      "utc": "2026-11-26T01:11:21.108135+00:00",
+      "trial": 1,
+      "container": {
+        "id": "7b1751808fa19719ea424e4070c4edb63edd9cf456b815bb4d037e24ccd7b1ff",
+        "image_ref": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+        "image_tag_id": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+        "running": true,
+        "status": "running",
+        "exit_code": 0,
+        "oom_killed": false,
+        "started_at": "2026-11-26T01:11:15.141154884Z",
+        "finished_at": "2026-11-26T01:11:10.620227381Z",
+        "restart_count": 0,
+        "restart_policy": "no"
+      },
+      "old_session_status": 404,
+      "new_reference_replay": {
+        "platform": "linux",
+        "sample_id": "000c88c56baa064ac7b1ec3ccd5f921f",
+        "session_id": "91be16b031f4470681105f2a9da1f15f",
+        "frames": "pre_bag;pre_shop;post_shop;inspect_bag",
+        "action": 2,
+        "bag_queries": 1,
+        "shop_queries": 0,
+        "prebag_reads": 1,
+        "observation_cost": 0.06,
+        "processing_ns": 89857414
+      },
+      "windows_sentinel_preserved": true,
+      "start_to_ready_s": 5.094000000011874,
+      "kill_to_ready_s": 9.719000000011874,
+      "readiness_attempts": 13
+    },
+    {
+      "event": "crash_recovery",
+      "utc": "2026-11-26T01:11:30.599496+00:00",
+      "trial": 2,
+      "container": {
+        "id": "7b1751808fa19719ea424e4070c4edb63edd9cf456b815bb4d037e24ccd7b1ff",
+        "image_ref": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+        "image_tag_id": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+        "running": true,
+        "status": "running",
+        "exit_code": 0,
+        "oom_killed": false,
+        "started_at": "2026-11-26T01:11:26.67694386Z",
+        "finished_at": "2026-11-26T01:11:22.667919929Z",
+        "restart_count": 0,
+        "restart_policy": "no"
+      },
+      "old_session_status": 404,
+      "new_reference_replay": {
+        "platform": "linux",
+        "sample_id": "000f8841655802a62f7aab89ffc16a16",
+        "session_id": "869cc1eeb9924340abe6d124cc357856",
+        "frames": "pre_bag;pre_shop;post_shop;inspect_bag",
+        "action": 2,
+        "bag_queries": 1,
+        "shop_queries": 0,
+        "prebag_reads": 1,
+        "observation_cost": 0.06,
+        "processing_ns": 78381188
+      },
+      "windows_sentinel_preserved": true,
+      "start_to_ready_s": 3.0319999999919673,
+      "kill_to_ready_s": 7.140999999988708,
+      "readiness_attempts": 8
+    },
+    {
+      "event": "crash_recovery",
+      "utc": "2026-11-26T01:11:39.920745+00:00",
+      "trial": 3,
+      "container": {
+        "id": "7b1751808fa19719ea424e4070c4edb63edd9cf456b815bb4d037e24ccd7b1ff",
+        "image_ref": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+        "image_tag_id": "sha256:9e736fd3c5fadc8ba59a9177be57b1638de6060ea3fb39ee1650d78826e0959a",
+        "running": true,
+        "status": "running",
+        "exit_code": 0,
+        "oom_killed": false,
+        "started_at": "2026-11-26T01:11:35.894633236Z",
+        "finished_at": "2026-11-26T01:11:31.960598912Z",
+        "restart_count": 0,
+        "restart_policy": "no"
+      },
+      "old_session_status": 404,
+      "new_reference_replay": {
+        "platform": "linux",
+        "sample_id": "00126a9227197f7ba2a87a01200f3f55",
+        "session_id": "27513f69756949e980ddb7e97b4594bf",
+        "frames": "pre_bag;pre_shop;post_shop;inspect_bag",
+        "action": 2,
+        "bag_queries": 1,
+        "shop_queries": 0,
+        "prebag_reads": 1,
+        "observation_cost": 0.06,
+        "processing_ns": 67900183
+      },
+      "windows_sentinel_preserved": true,
+      "start_to_ready_s": 3.0160000000032596,
+      "kill_to_ready_s": 6.969000000011874,
+      "readiness_attempts": 8
+    }
+  ],
+  "post_health": {
+    "windows": {
+      "status": "ok",
+      "protocol": "sf-p6-002-api-v1",
+      "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+      "sessions": 0,
+      "capacity": 64,
+      "ttl_seconds": 300,
+      "runtime": {
+        "fastapi": "0.128.2",
+        "pydantic": "2.13.5",
+        "uvicorn": "0.48.0"
+      },
+      "source_sha256": {
+        "semantic_api.py": "325c6c4154722f0f9c04e3ca2dea6c56f9d42ebe35821927a0bd9b06ebd483ed",
+        "live_semantic.py": "046f7d78008520b5fd11a343d4aae2bfaf277d66e6046d470c12babe8bcbbad7"
+      }
+    },
+    "linux": {
+      "status": "ok",
+      "protocol": "sf-p6-002-api-v1",
+      "freeze_sha256": "6f15e0ae32d4ba39c00f4860c5d9b294171e5e6f52dde40aa213f86629e4e5fa",
+      "sessions": 0,
+      "capacity": 64,
+      "ttl_seconds": 300,
+      "runtime": {
+        "fastapi": "0.128.2",
+        "pydantic": "2.13.5",
+        "uvicorn": "0.48.0"
+      },
+      "source_sha256": {
+        "semantic_api.py": "325c6c4154722f0f9c04e3ca2dea6c56f9d42ebe35821927a0bd9b06ebd483ed",
+        "live_semantic.py": "046f7d78008520b5fd11a343d4aae2bfaf277d66e6046d470c12babe8bcbbad7"
+      }
+    }
+  },
+  "events_sha256": "d1e661a873f12434f2c4ffa67dde49ffce6aad508c4109e165c52b908f2e5f23",
+  "note": "Real idle TTL, health probes may trigger lazy purge; refreshed control. Three intentional SIGKILLs and explicit manual Docker starts. Polls are readiness probes, not inference retries. No automatic failover, production availability or accuracy claim."
+}

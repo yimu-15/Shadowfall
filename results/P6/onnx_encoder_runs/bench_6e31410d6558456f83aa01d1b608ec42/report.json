@@ -1,0 +1,254 @@
+{
+  "batch_sizes": [
+    1,
+    8
+  ],
+  "calibration_rgb_endpoint_set_sha256": "511cec16ff84dd87ba817d76a38274dd3fd5f40dc0644cf67b09b8d07fa53c93",
+  "frames": 64,
+  "historical_deep_report_sha256": "2c8efc12ca08c9a05a33515492fa3b53c782a58f078104c7cdcac9354434f9ed",
+  "interop_threads": 1,
+  "models": {
+    "mobilenet_v3_small": {
+      "batches": {
+        "1": {
+          "backends": {
+            "onnxruntime": {
+              "batch_ms": {
+                "max": 1.6539,
+                "p50": 0.9904999999999999,
+                "p95": 1.2597749999999999,
+                "p99": 1.5283300000000002
+              },
+              "calls": 192,
+              "images": 192,
+              "images_per_second": 979.4953864236837
+            },
+            "pytorch": {
+              "batch_ms": {
+                "max": 5.5496,
+                "p50": 3.8976,
+                "p95": 4.835484999999999,
+                "p99": 5.4124300000000005
+              },
+              "calls": 192,
+              "images": 192,
+              "images_per_second": 248.92166357459288
+            }
+          },
+          "p50_speedup": 3.9349823321554775,
+          "parity": {
+            "max_abs": 1.6093254089355469e-06,
+            "mean_abs": 1.3825230382735754e-07,
+            "min_cosine": 0.9999999999728626
+          }
+        },
+        "8": {
+          "backends": {
+            "onnxruntime": {
+              "batch_ms": {
+                "max": 5.0991,
+                "p50": 4.32,
+                "p95": 4.932215,
+                "p99": 5.066026
+              },
+              "calls": 24,
+              "images": 192,
+              "images_per_second": 1833.52719063526
+            },
+            "pytorch": {
+              "batch_ms": {
+                "max": 13.5514,
+                "p50": 11.62265,
+                "p95": 13.310915,
+                "p99": 13.518165
+              },
+              "calls": 24,
+              "images": 192,
+              "images_per_second": 683.3820005723323
+            }
+          },
+          "p50_speedup": 2.6904282407407405,
+          "parity": {
+            "max_abs": 1.6838312149047852e-06,
+            "mean_abs": 1.3995067149608076e-07,
+            "min_cosine": 0.99999999997213
+          }
+        }
+      },
+      "encoder_source": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+      "encoder_state_sha256": "e4b2f4abc425b77ee33ac8bd6771c6e6f561cd258855bf3af4e7d0ef560b5c7d",
+      "onnx_bytes": 3720166,
+      "onnx_sha256": "d45fd01b88813059cea2d79269a3d4d6774e0b3d4d92a0404317ab0f8236134d",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    "resnet18": {
+      "batches": {
+        "1": {
+          "backends": {
+            "onnxruntime": {
+              "batch_ms": {
+                "max": 11.5342,
+                "p50": 6.587949999999999,
+                "p95": 7.09823,
+                "p99": 7.23006
+              },
+              "calls": 192,
+              "images": 192,
+              "images_per_second": 149.7087696590227
+            },
+            "pytorch": {
+              "batch_ms": {
+                "max": 18.8208,
+                "p50": 11.541899999999998,
+                "p95": 13.480199999999998,
+                "p99": 15.589651000000009
+              },
+              "calls": 192,
+              "images": 192,
+              "images_per_second": 85.20538514010096
+            }
+          },
+          "p50_speedup": 1.7519714023330475,
+          "parity": {
+            "max_abs": 4.6938657760620117e-07,
+            "mean_abs": 2.3993191433646643e-08,
+            "min_cosine": 0.9999999999991087
+          }
+        },
+        "8": {
+          "backends": {
+            "onnxruntime": {
+              "batch_ms": {
+                "max": 63.6473,
+                "p50": 51.861050000000006,
+                "p95": 56.74724,
+                "p99": 62.062231999999995
+              },
+              "calls": 24,
+              "images": 192,
+              "images_per_second": 150.44033179928596
+            },
+            "pytorch": {
+              "batch_ms": {
+                "max": 81.2307,
+                "p50": 71.56989999999999,
+                "p95": 77.970135,
+                "p99": 80.542287
+              },
+              "calls": 24,
+              "images": 192,
+              "images_per_second": 110.7476882141099
+            }
+          },
+          "p50_speedup": 1.3800318350669718,
+          "parity": {
+            "max_abs": 4.6938657760620117e-07,
+            "mean_abs": 2.3993191433646643e-08,
+            "min_cosine": 0.9999999999991087
+          }
+        }
+      },
+      "encoder_source": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "encoder_state_sha256": "4a52ecf97d4dce995776f51d3d8f343cc2b47d00bb1deed07a09a570b7edaac1",
+      "onnx_bytes": 44697796,
+      "onnx_sha256": "2f483be1419376991d1901020e6f33bce4f78b9ec075aaca90014bf95d4d7875",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  },
+  "note": "Public calibration only; no supervision/test/private access. Preprocessing, disk, model loading/export and HTTP excluded from timed encoder calls. No RAM/VRAM or GPU claims.",
+  "protocol": "sf-p6-004-onnx-encoder-v1",
+  "public_calibration_manifest_sha256": "ee732e1e239efa9bb49ba02510f91cfc58ed26b86e24abb1560616f650a8521e",
+  "rounds": 3,
+  "runtime": {
+    "Pillow": "12.3.0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "onnx": "1.17.0",
+    "onnxruntime": "1.22.0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "python": "3.11.9",
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128"
+  },
+  "scope": "CPU FP32 normalized encoder only; no classifier, no frozen verifier changes",
+  "selected_rgb_sha256": [
+    "006c6250a0deec2a5fd583ac57073837bba3196c6c3440e1bb4bfa62320d5142",
+    "00797e7b57623556b74d4530d6c28fcd728084b5a0185485c5728a487e14c64b",
+    "009a6462c231eaac232b73cb184aeb29febce9b3c0b6480a7204f91d7d9a231c",
+    "01679abd07ab15fe83a63a856ab91179cdb2ed824a5f745a3c1f54cc3067d0e2",
+    "0326f17bb440372f5d6fceed971e0f7d59faba6db08e06ac36748fffc87f2bf6",
+    "04442bce3329b9bfbfdd8fd70b6a3966b8c72f019f869ff633df5dd8c77ae88f",
+    "046d1ce9ccf7925ae35daa0508619441fca7198bd53a77da854f6e490df4f76f",
+    "047b1e4a9819e863cf052c2aab06cdd65a3d315e92299962e778035af8a95a90",
+    "04f78f173b4b5d2b65a83f2d69d9e0a9075235cd5f9da83362fa9771c4837ebb",
+    "05d22098ad79c7e8a53f70734041532f834cc29e33ad56f0939db52c9679b977",
+    "060504b0912d10811cc883764dbda8aad136f71b892f675e3aa6af3109e6a629",
+    "08b8c6b8ab670b4dc9be86d29631aaf520bd9e855d91c3d1218f6362ad33b72c",
+    "0a228baba70d1b59a6c8647e7881c1da514fa519360694dc4cc09ef238011069",
+    "0a5fdbd7eb6901847cae62809c43c59a299126a526a9dc9fdd47ce0c854dc5d7",
+    "0c404e73c7fa767579e89b1aa76fb4a67283a7f24d058ccc8391cac412f9422e",
+    "0c40d54b0ade6a3edf2253ce3c081f8aad439f1a7aaafc73fb9c4f6c3c5e094e",
+    "0cd818b42e76aa9644e0dd42f5b8f55ca508c652130bbe55d313e5f3fab8df66",
+    "0ceae44fbe45e1a1121ddddb5e52ced01a89378649e63bef8dd925a2d0476b46",
+    "0f5c77cfd3059fd6517f532b725572d2446db8f35b48e7444e7562291286201c",
+    "11cbbac6cf002031f1781d1c7d706c685b7af2df9b2fbd9b936cc01cc7d2d982",
+    "121ddcf56539acaf3e77974510d32cec9f6550c89c2694bb57882a251784004f",
+    "123a353f8383ebda89c966a47ea220621e26a7c330428ddf9331dc811b9eb925",
+    "14029170f225daa0f043a1c9c64ef853ed8ea88ff39a1aff736b1009e6f3ac1b",
+    "14c5f8ea6824e4e553d1509fbd1167641f2a55d65de9efac63eaa8e3d258581a",
+    "165fb8715115fa5ef882c4538be39762885d38a7dc2e5645539a508d65ca8c00",
+    "17b54cf069f9d0ef08c49e57587da88599747e884b438b8397f2332be7e4714d",
+    "17c3606717732dcaa02eed50dbe29426cec6ba99ff5a174a3d7e16ff93742b65",
+    "17c56084b335b88ab8e88265c138d6fe34595542bfd926e1682d1729bb62b63b",
+    "17e3c85aa7567feeb23fc01e2c1e464a8e0804dd2f1543c29cb6ac150d5c7e68",
+    "191a26db706def4676de5eed6ac7be716f60f858d56f3afd155c5f99b12ab8f9",
+    "1a7d67c4f0a4df35a0301a6fba7b8a45f7af591869bf12bd9b73fcaf6b151437",
+    "1b7ec4971e42ab260913bd7fed2992b60a43ffc75ebe6e170a33ae13412d5992",
+    "1c3f32d3757ada8184abdff4d33e4b52c2f3e3020f71b661ab001f0a6bad19bd",
+    "1d5bda012f4d8160d90ac58af3f2c29aeead1758a19604f8d973d880cd8d69f2",
+    "1ed8192b4c7017a45d27aa98c9ce1dfa4c24c05958e9d4085658032c7b5ad832",
+    "1f78b217e971c85b3945d6757ca95f2866ad9ba0dcd4d47c80fb7372f3cbf3f8",
+    "1f9907ec13f9d1592fc626623b5008f691156405004b9311f375234716ab7833",
+    "20bda2ac4e374420ea929a91685b3dc658bc5e25272c93dcc59128692d7fd892",
+    "218844ab6327a8a357ed4ac5f8c9ec4c14f307ef57334ab46f32c57f2a8a67fe",
+    "2220c2c9abd2a17457b6af0ec61ec435d640e2f9c55996c68c387033c9387a34",
+    "2287844744367b2934252d6081a9479cfd96cb2918d42098e68c42b281a493b9",
+    "2320f5f00d01bd827f0a981056d21ebe8d309f562edc9116dce41111daa65ba8",
+    "2621f1c07394469f4348c309fb898e63ee7c4db622b0928764d2dce123dac72b",
+    "27cc28e22e5a913588ded833656a83ae0404010991343a6254ea1dea83090029",
+    "2806469bb0c98f791365f203ee82f1c03f14f96d6b4be7056e76bf2d70bd0be9",
+    "29efb27885614e6f428abfc64b5a8d8bc73570a091d24e9a52014dea257e457c",
+    "2a18bd39e746fa9909c9a5071cba922549248ab6ea3220b751a2267f5b2681ef",
+    "2a3e051f6ff217bbfa2807be4ce08ddc655668eef4a977f127cb5de33ad72462",
+    "2a5b46f8221f29194b562f814eaabd417afc8465520030bf3f6a5ea3a342679e",
+    "2aab8e87bd82e3d3c59bfdfbccac68519662296211e0b205d55d0b37a06602d1",
+    "2bbfb99c79fd7b667dda0f38393ccd7cfdfeef817d0fd648e2cc8d11e84ef47d",
+    "2c218cfdcd8d48e37627f36a5a7a82e558d032269269872004c4fab74b21e484",
+    "2c5adfb4f56227979da829f0a40106d70152e22da6e093195ac0ae2b7db2061c",
+    "2d5e5a5a253a532d09a0242893a1cfeb1af313530e5ba16e1ee9eedf94e86d13",
+    "2d758e3d8e1561251a7680859fcb19c24032145775178f83a69d529cc2640327",
+    "2fb8f6564b1c193c57dbe6e5173a21eb3249471c1121ad38042ca8a3d50217c6",
+    "303f8744748a3a85e40d2d64e036c74df9e6a3d0113f3a4f1e5009b09740ab7a",
+    "31a100a203bb17b7b9b1ae5e101eb3b84abade029af613efbab2cdb53fe696d2",
+    "3217c01d62a71b79c2d7f2b036e7289ca984f16f981416c78ce013082f401380",
+    "32255a8abb0e9609814c7722f7a5c569a5e0701848a9f52dc28bb29ac58648c5",
+    "3287ada276f78ebda9ce6789364996bd96138361a60397e4de38ec146872627a",
+    "37f7e2e9e3f749be1e493d7fce45290c6a9e1f466f0eeb17bcce9e5fc871ca6c",
+    "391cf7914d9795451dca5e1071cba9a774a3cd0b7fa9d9602fb0f1b3c51c716e",
+    "3a0fcef92bdc5e4d3b8bdbff31a8e51054fe24879c08ab332be621505b708d80"
+  ],
+  "source_sha256": {
+    "baselines.py": "6b73c2674b2f981b04250929985bbefdf4f258625650979c0372d32f7ca69491",
+    "benchmark_onnx_encoders.py": "ae5daedef518ff5fe217e22dcd5091661bcbc215d545272bfed6da19a19fc233",
+    "deep_baselines.py": "5df0b388b9bf04f65d948aeee93b1bf8a093643c0b0933f94ea4a9e4792166e0"
+  },
+  "threads": 4,
+  "timing_rows": 864,
+  "timings_sha256": "ce7b9c656e864e0a2d615be067e2f02674523dab88d4f6afe8cf9eb1bccf634b",
+  "unique_calibration_frames": 285,
+  "warmups_per_backend_per_batch": 10
+}

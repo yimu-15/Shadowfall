@@ -1,0 +1,92 @@
+[
+  {
+    "test": "wrong_order",
+    "actual": 409,
+    "expected": 409
+  },
+  {
+    "test": "invalid_png",
+    "actual": 422,
+    "expected": 422
+  },
+  {
+    "test": "invalid_media",
+    "actual": 415,
+    "expected": 415
+  },
+  {
+    "test": "oversize",
+    "actual": 413,
+    "expected": 413
+  },
+  {
+    "test": "unchanged_after_errors",
+    "actual": true,
+    "expected": true
+  },
+  {
+    "test": "duplicate_parallel",
+    "actual": [
+      200,
+      409
+    ],
+    "expected": [
+      200,
+      409
+    ]
+  },
+  {
+    "test": "one_frame_accepted",
+    "actual": [
+      "pre_bag"
+    ],
+    "expected": [
+      "pre_bag"
+    ]
+  },
+  {
+    "test": "isolation",
+    "actual": true,
+    "expected": true
+  },
+  {
+    "test": "cancel",
+    "actual": "cancelled",
+    "expected": "cancelled"
+  },
+  {
+    "test": "deleted_404",
+    "actual": 404,
+    "expected": 404
+  },
+  {
+    "test": "capacity_count",
+    "actual": 64,
+    "expected": 64
+  },
+  {
+    "test": "capacity_overflow",
+    "actual": 503,
+    "expected": 503
+  },
+  {
+    "test": "capacity_recovered",
+    "actual": 64,
+    "expected": 64
+  },
+  {
+    "test": "post_probe_no_leak",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "test": "recovered_session",
+    "actual": 2,
+    "expected": 2
+  },
+  {
+    "test": "post_recovery_no_leak",
+    "actual": 0,
+    "expected": 0
+  }
+]

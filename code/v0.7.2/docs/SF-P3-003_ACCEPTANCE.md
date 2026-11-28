@@ -1,0 +1,8 @@
+# SF-P3-003 / v0.2.8 acceptance
+Baseline: v0.2.7 (43cf6ea), 757 historical checks. New suite: 80 expected checks; total 837. Actual Godot execution required.
+
+- F5 saves only in safe town with live READY player; return to town, rest and quest reward auto-save. Esc/R pauses; resume, save, save-and-return, or two-click discard-and-return. Outside town save disabled. New game with existing save requires second confirmation; does not delete on entry.
+- Close the game after saving, reopen and continue; compare player resources, level, gear, stacks, gold, six skills, exact quest flags, visited cells, camps and cooldowns, room state, gate collision, live monster HP, loot and boss stage. Reopen a previously collected chest or claim a quest: no reward. Verify final completion recap frozen.
+- Primary JSON envelope has version, kind, SHA-256 of payload string. Validate schema and counters before restoration; previous verified primary is backup. Temp is verified before rotating primary. Corrupt primary may roll back to backup, not recover unsaved progress; both invalid means continue disabled. This is not cryptographic anti-cheat or guaranteed power-loss durability. Test suite writes only unique disposable user://sf_test_* files.
+- Checkpoint is town-only; combat transients (pending warnings, hit reaction, projectiles, routes, player action state) reset on load. Audio preferences persist separately. Research mode blocks checkpoint writes; legacy modes unchanged.
+- Verify pause stops gameplay, settings persist after restart, and new game does not overwrite until next save. Full regression through tools/test.ps1.

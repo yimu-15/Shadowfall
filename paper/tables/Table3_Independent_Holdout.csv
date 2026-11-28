@@ -1,0 +1,10 @@
+Representation,Policy,Full risk,SR (%),Cov. (%),FPR (%)
+Constant,Reject,0.200000,0.0,0.00,0.0
+Generic,Active gate,0.200000,0.0,0.00,0.0
+Conditioned,Active gate,0.200000,0.0,0.00,0.0
+Conjunctive,Active gate,0.200000,0.0,0.00,0.0
+Raw action fields,Active gate,0.213375,22.5,17.50,0.0
+Constraint vector,Legacy active,0.260000,30.0,50.00,0.0
+Constraint vector,Fixed bag,0.216875,30.0,21.56,0.0
+Constraint vector,Active,0.216875,30.0,21.56,0.0
+Constraint vector (Ours),Active gate,0.216875,30.0,21.56,0.0
