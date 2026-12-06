@@ -1,6 +1,6 @@
 ## 🎮 Gameplay Demonstration
 
-Uploading 12月6日(1).mp4…
+https://github.com/user-attachments/assets/9d1a6786-8b1a-430a-aff9-b90e3ce52205
 
 
 Shadowfall — Standalone Action RPG v0.3.0
