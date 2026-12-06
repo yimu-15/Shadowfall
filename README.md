@@ -1,4 +1,9 @@
-# Shadowfall research release candidate
+## 🎮 Gameplay Demonstration
+
+Shadowfall — Standalone Action RPG v0.3.0
+
+Real-time combat, enemy pathfinding, character progression,
+inventory management, trading and boss encounters.
 
 Target repository: https://github.com/yimu-15/Shadowfall
 
